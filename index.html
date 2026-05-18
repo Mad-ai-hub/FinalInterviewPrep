@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mutinex Final Interview — Pete Photinos Prep</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #FAFAF7;
+  --surface: #FFFFFF;
+  --surface-2: #F4F2ED;
+  --surface-3: #EFECE4;
+  --line: #E2DED5;
+  --ink: #0B0B1F;
+  --ink-2: #2A2A3D;
+  --muted: #6B6B83;
+  --purple: #5B21B6;
+  --purple-soft: #EDE9FE;
+  --pink: #BE185D;
+  --pink-soft: #FCE7F3;
+  --green: #047857;
+  --green-soft: #D1FAE5;
+  --amber: #B45309;
+  --amber-soft: #FEF3C7;
+  --red: #B91C1C;
+  --red-soft: #FEE2E2;
+  --blue: #1D4ED8;
+  --blue-soft: #DBEAFE;
+  --radius-s: 8px;
+  --radius-m: 14px;
+  --radius-l: 22px;
+  --shadow-s: 0 1px 2px rgba(11,11,31,0.06);
+  --shadow-m: 0 4px 12px rgba(11,11,31,0.08);
+  --shadow-l: 0 12px 32px rgba(11,11,31,0.12);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+body { padding-bottom: 80px; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+h1, h2, h3, h4 { font-family: "Charter", "Iowan Old Style", Georgia, serif; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; color: var(--ink); }
+h1 { font-size: 48px; margin: 0 0 12px; }
+h2 { font-size: 32px; margin: 40px 0 16px; }
+h3 { font-size: 22px; margin: 20px 0 10px; }
+h4 { font-size: 17px; margin: 14px 0 6px; font-family: inherit; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+p { margin: 0 0 14px; }
+button { font-family: inherit; cursor: pointer; }
+a { color: var(--purple); }
+hr { border: none; border-top: 1px solid var(--line); margin: 32px 0; }
+
+/* Header */
+.hero {
+  background: linear-gradient(135deg, #1B1145 0%, #2D1B5E 50%, #4C1D95 100%);
+  color: #FFFFFF;
+  padding: 72px 0 56px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(circle at 85% 30%, rgba(236,72,153,0.25), transparent 50%), radial-gradient(circle at 10% 80%, rgba(139,92,246,0.3), transparent 45%);
+  pointer-events: none;
+}
+.hero .container { position: relative; z-index: 1; }
+.hero h1 { color: #FFFFFF; font-size: 52px; }
+.hero .tag { display: inline-block; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 20px; backdrop-filter: blur(6px); }
+.hero .lede { font-size: 20px; max-width: 640px; color: rgba(255,255,255,0.88); font-weight: 400; }
+.hero .quote { margin-top: 28px; padding: 20px 24px; border-left: 3px solid #F472B6; background: rgba(255,255,255,0.06); border-radius: 0 var(--radius-m) var(--radius-m) 0; font-size: 17px; font-style: italic; max-width: 720px; }
+.hero .quote cite { display: block; margin-top: 10px; font-style: normal; font-size: 14px; color: rgba(255,255,255,0.65); }
+
+/* Sticky nav */
+nav.tabs {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(250,250,247,0.96); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+nav.tabs .container { display: flex; gap: 4px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; }
+nav.tabs button {
+  background: transparent; border: 1px solid transparent; padding: 8px 14px; border-radius: 999px;
+  font-size: 14px; font-weight: 500; color: var(--muted); white-space: nowrap; transition: all 0.15s;
+}
+nav.tabs button:hover { color: var(--ink); background: var(--surface-2); }
+nav.tabs button.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+
+/* Sections */
+section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+section:last-of-type { border-bottom: none; }
+section .eyebrow { display: inline-block; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--purple); font-weight: 700; margin-bottom: 8px; }
+
+/* Cards */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-l); padding: 28px; box-shadow: var(--shadow-s); margin-bottom: 18px; }
+.card-tight { padding: 18px; border-radius: var(--radius-m); }
+.grid { display: grid; gap: 18px; }
+.grid-2 { grid-template-columns: 1fr 1fr; }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 780px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } .hero h1 { font-size: 38px; } h1 { font-size: 38px; } h2 { font-size: 26px; } }
+
+/* Reframe comparison */
+.reframe { display: grid; grid-template-columns: 1fr auto 1fr; gap: 20px; align-items: stretch; margin: 22px 0; }
+.reframe .side { padding: 22px; border-radius: var(--radius-m); }
+.reframe .old { background: var(--red-soft); border: 1px solid #FCA5A5; }
+.reframe .old h4 { color: var(--red); }
+.reframe .new { background: var(--green-soft); border: 1px solid #6EE7B7; }
+.reframe .new h4 { color: var(--green); }
+.reframe .arrow { align-self: center; font-size: 28px; color: var(--muted); }
+.reframe ul { margin: 0; padding-left: 18px; }
+.reframe li { margin-bottom: 6px; font-size: 15px; }
+@media (max-width: 780px) { .reframe { grid-template-columns: 1fr; } .reframe .arrow { transform: rotate(90deg); text-align: center; } }
+
+/* Stat */
+.stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 20px 0; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-m); padding: 18px; }
+.stat .num { font-size: 30px; font-weight: 700; color: var(--purple); font-family: "Charter", Georgia, serif; line-height: 1; margin-bottom: 6px; }
+.stat .label { font-size: 13px; color: var(--muted); line-height: 1.3; }
+@media (max-width: 780px) { .stat-row { grid-template-columns: 1fr 1fr; } }
+
+/* Drill simulator */
+.drill { background: linear-gradient(180deg, var(--surface) 0%, var(--surface-2) 100%); border: 1px solid var(--line); border-radius: var(--radius-l); padding: 28px; position: relative; }
+.drill-picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.drill-picker button { background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; font-size: 13px; color: var(--ink-2); transition: all 0.15s; }
+.drill-picker button:hover { background: var(--purple-soft); border-color: var(--purple); }
+.drill-picker button.active { background: var(--purple); color: #FFF; border-color: var(--purple); }
+
+.drill-stage { min-height: 300px; }
+.drill-level { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-m); padding: 20px 22px; margin-bottom: 12px; position: relative; opacity: 0; transform: translateY(8px); transition: all 0.3s ease; }
+.drill-level.show { opacity: 1; transform: translateY(0); }
+.drill-level .badge { position: absolute; top: -10px; left: 18px; background: var(--purple); color: #FFF; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; }
+.drill-level .prompt { font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+.drill-level .answer { font-size: 16px; color: var(--ink); line-height: 1.55; }
+.drill-actions { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.btn { padding: 10px 18px; border-radius: var(--radius-s); font-size: 14px; font-weight: 600; border: 1px solid transparent; transition: all 0.15s; }
+.btn-primary { background: var(--ink); color: #FFF; }
+.btn-primary:hover { background: var(--purple); }
+.btn-secondary { background: var(--surface); color: var(--ink); border-color: var(--line); }
+.btn-secondary:hover { background: var(--surface-2); }
+.btn-ghost { background: transparent; color: var(--muted); }
+.btn-ghost:hover { color: var(--ink); }
+
+.selftest textarea { width: 100%; min-height: 80px; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius-s); font-family: inherit; font-size: 15px; resize: vertical; background: var(--surface); color: var(--ink); margin-top: 8px; }
+.selftest textarea:focus { outline: none; border-color: var(--purple); }
+
+/* Product cards */
+.product { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-l); overflow: hidden; margin-bottom: 22px; }
+.product-head { padding: 24px 28px; border-bottom: 1px solid var(--line); display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; cursor: pointer; }
+.product-head:hover { background: var(--surface-2); }
+.product-head h3 { margin: 0 0 6px; font-size: 24px; }
+.product-head .sub { font-size: 15px; color: var(--muted); }
+.product-head .pill { display: inline-block; background: var(--purple-soft); color: var(--purple); padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 6px; }
+.product-head .chev { font-size: 22px; color: var(--muted); transition: transform 0.2s; }
+.product.open .chev { transform: rotate(180deg); }
+.product-body { padding: 0 28px; max-height: 0; overflow: hidden; transition: all 0.3s ease; }
+.product.open .product-body { padding: 20px 28px 28px; max-height: 4000px; }
+
+.product-row { display: grid; grid-template-columns: 130px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.product-row:last-child { border-bottom: none; }
+.product-row .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; padding-top: 3px; }
+.product-row .val { font-size: 15px; color: var(--ink); }
+@media (max-width: 780px) { .product-row { grid-template-columns: 1fr; gap: 4px; } }
+
+.pete-angle { background: var(--amber-soft); border-left: 3px solid var(--amber); padding: 14px 18px; border-radius: 0 var(--radius-s) var(--radius-s) 0; margin-top: 10px; font-size: 15px; }
+.pete-angle strong { color: var(--amber); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+
+.cfo-translate { background: var(--blue-soft); border-left: 3px solid var(--blue); padding: 14px 18px; border-radius: 0 var(--radius-s) var(--radius-s) 0; margin-top: 10px; font-size: 15px; }
+.cfo-translate strong { color: var(--blue); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+
+/* Phrase lists */
+.phrases { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.phrases .col { padding: 20px; border-radius: var(--radius-m); }
+.phrases .bad { background: var(--red-soft); border: 1px solid #FCA5A5; }
+.phrases .good { background: var(--green-soft); border: 1px solid #6EE7B7; }
+.phrases h4 { margin-top: 0; }
+.phrases .bad h4 { color: var(--red); }
+.phrases .good h4 { color: var(--green); }
+.phrases ul { margin: 8px 0 0; padding-left: 20px; }
+.phrases li { margin-bottom: 8px; font-size: 15px; }
+.phrases .bad li { color: #7F1D1D; }
+.phrases .good li { color: #064E3B; font-weight: 500; }
+@media (max-width: 780px) { .phrases { grid-template-columns: 1fr; } }
+
+/* Simulator */
+.sim-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-l); padding: 28px; min-height: 280px; }
+.sim-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; font-size: 13px; color: var(--muted); }
+.sim-q { font-size: 24px; font-family: "Charter", Georgia, serif; font-weight: 700; color: var(--ink); margin-bottom: 18px; line-height: 1.3; }
+.sim-timer { background: var(--surface-2); padding: 10px 14px; border-radius: var(--radius-s); display: inline-block; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 18px; color: var(--ink); }
+.sim-answer { background: var(--purple-soft); border-left: 3px solid var(--purple); padding: 16px 18px; border-radius: 0 var(--radius-s) var(--radius-s) 0; margin-top: 14px; font-size: 16px; line-height: 1.55; }
+.sim-answer strong { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--purple); margin-bottom: 8px; }
+.sim-followup { background: var(--amber-soft); border-left: 3px solid var(--amber); padding: 14px 18px; border-radius: 0 var(--radius-s) var(--radius-s) 0; margin-top: 10px; font-size: 15px; }
+.sim-followup strong { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--amber); margin-bottom: 6px; }
+
+.sim-category-picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.sim-category-picker button { background: var(--surface); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; font-size: 12px; color: var(--muted); }
+.sim-category-picker button.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+
+.sim-controls { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+
+/* Opener */
+.opener { background: var(--surface-3); border-radius: var(--radius-l); padding: 28px; font-family: "Charter", Georgia, serif; font-size: 19px; line-height: 1.6; color: var(--ink); position: relative; }
+.opener .mark { background: linear-gradient(180deg, transparent 60%, #FDE68A 60%); padding: 0 2px; }
+.opener .kw { color: var(--purple); font-weight: 700; }
+
+/* Questions for Pete */
+.qpete { border-left: 3px solid var(--purple); padding: 14px 18px; margin-bottom: 14px; background: var(--surface); border-radius: 0 var(--radius-s) var(--radius-s) 0; }
+.qpete .cat { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--purple); font-weight: 700; margin-bottom: 6px; }
+.qpete .q { font-size: 16px; color: var(--ink); font-style: italic; margin-bottom: 6px; line-height: 1.5; }
+.qpete .why { font-size: 13px; color: var(--muted); }
+
+/* Pete profile */
+.pete-card { display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: start; }
+.pete-avatar { width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, #4C1D95, #BE185D); display: flex; align-items: center; justify-content: center; color: #FFF; font-size: 38px; font-weight: 700; font-family: "Charter", Georgia, serif; flex-shrink: 0; }
+@media (max-width: 600px) { .pete-card { grid-template-columns: 1fr; } .pete-avatar { margin: 0 auto; } }
+
+/* Checklist */
+.checklist { list-style: none; padding: 0; margin: 0; }
+.checklist li { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; cursor: pointer; user-select: none; }
+.checklist li:last-child { border-bottom: none; }
+.checklist li .box { width: 20px; height: 20px; border: 2px solid var(--line); border-radius: 5px; flex-shrink: 0; margin-top: 2px; display: flex; align-items: center; justify-content: center; transition: all 0.15s; }
+.checklist li.done .box { background: var(--green); border-color: var(--green); color: #FFF; }
+.checklist li.done .box::after { content: "✓"; font-size: 13px; font-weight: bold; }
+.checklist li.done .text { text-decoration: line-through; color: var(--muted); }
+
+/* Boardroom shift diagram */
+.boardroom { background: var(--surface); border-radius: var(--radius-l); padding: 30px; border: 1px solid var(--line); }
+.boardroom svg { width: 100%; max-width: 680px; height: auto; display: block; margin: 0 auto; }
+
+/* Tenure visual */
+.tenure { margin: 20px 0; }
+.tenure-bar { display: flex; gap: 3px; margin-top: 10px; }
+.tenure-bar .tick { flex: 1; height: 22px; background: var(--surface-3); border-radius: 3px; transition: all 0.15s; }
+.tenure-bar .tick.used { background: var(--amber); }
+.tenure-meta { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+/* callout */
+.callout { border-radius: var(--radius-m); padding: 18px 22px; margin: 18px 0; font-size: 15px; }
+.callout.purple { background: var(--purple-soft); border-left: 3px solid var(--purple); color: #3B0764; }
+.callout.amber { background: var(--amber-soft); border-left: 3px solid var(--amber); color: #78350F; }
+.callout.green { background: var(--green-soft); border-left: 3px solid var(--green); color: #064E3B; }
+.callout h4 { color: inherit; margin-top: 0; }
+
+/* Value spine */
+.value-intro { font-size: 17px; color: var(--ink-2); max-width: 780px; }
+.value-table-wrap { overflow-x: auto; margin: 24px -8px 16px; padding: 0 8px 8px; }
+.value-table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 900px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-l); overflow: hidden; }
+.value-table th { background: var(--surface-3); padding: 14px 16px; text-align: left; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); border-bottom: 1px solid var(--line); vertical-align: top; }
+.value-table td { padding: 18px 16px; font-size: 13.5px; color: var(--ink-2); line-height: 1.5; border-bottom: 1px solid var(--line); vertical-align: top; }
+.value-table tr:last-child td { border-bottom: none; }
+.value-table .value-label { background: var(--surface-2); min-width: 150px; border-right: 1px solid var(--line); }
+.value-table .value-label .num { font-family: "Charter", Georgia, serif; font-size: 28px; font-weight: 700; color: var(--purple); line-height: 1; }
+.value-table .value-label .name { font-family: "Charter", Georgia, serif; font-size: 18px; font-weight: 700; color: var(--ink); margin: 4px 0 6px; }
+.value-table .value-label .sub { font-size: 12px; color: var(--muted); font-style: italic; }
+.value-table .stats-cell ul, .value-table .why-cell ul, .value-table .how-cell ul, .value-table .prod-cell ul { margin: 0; padding-left: 16px; }
+.value-table .stats-cell li, .value-table .why-cell li, .value-table .how-cell li, .value-table .prod-cell li { margin-bottom: 6px; }
+.value-table .stats-cell strong { color: var(--purple); }
+.value-table .case-cell { background: var(--surface-2); }
+.value-table .case-cell .case-name { font-weight: 700; font-size: 15px; color: var(--ink); margin-bottom: 4px; font-family: "Charter", Georgia, serif; }
+.value-table .case-cell .case-lede { font-size: 13px; color: var(--muted); }
+
+/* Case study dropdowns */
+.cases-section { margin-top: 30px; }
+.case-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-l); margin-bottom: 14px; overflow: hidden; transition: box-shadow 0.2s; }
+.case-card:hover { box-shadow: var(--shadow-m); }
+.case-head { padding: 20px 24px; cursor: pointer; display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; }
+.case-head:hover { background: var(--surface-2); }
+.case-head .case-pill { background: var(--purple-soft); color: var(--purple); padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; }
+.case-head .case-title { font-family: "Charter", Georgia, serif; font-size: 20px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
+.case-head .case-meta { font-size: 13px; color: var(--muted); }
+.case-head .chev { font-size: 22px; color: var(--muted); transition: transform 0.2s; }
+.case-card.open .chev { transform: rotate(180deg); }
+.case-body { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+.case-card.open .case-body { max-height: 5000px; }
+.case-body-inner { padding: 6px 24px 28px; border-top: 1px solid var(--line); }
+.case-body-inner h4 { font-family: inherit; text-transform: uppercase; font-size: 11px; letter-spacing: 0.09em; color: var(--purple); font-weight: 700; margin: 20px 0 8px; }
+.case-body-inner h4:first-child { margin-top: 18px; }
+.case-body-inner p { font-size: 14.5px; color: var(--ink-2); line-height: 1.6; margin: 0 0 10px; }
+.case-body-inner ul { font-size: 14.5px; color: var(--ink-2); line-height: 1.6; margin: 0 0 14px; padding-left: 20px; }
+.case-body-inner li { margin-bottom: 6px; }
+.case-body-inner .pitch-box { background: var(--purple-soft); border-left: 3px solid var(--purple); padding: 14px 18px; border-radius: 0 var(--radius-s) var(--radius-s) 0; margin: 14px 0; }
+.case-body-inner .pitch-box strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--purple); margin-bottom: 6px; }
+.case-body-inner .caveat { background: var(--amber-soft); border-left: 3px solid var(--amber); padding: 12px 16px; border-radius: 0 var(--radius-s) var(--radius-s) 0; margin: 14px 0; font-size: 13.5px; color: #78350F; }
+
+/* Pete pushback drill inside case cards */
+.pushback { background: var(--ink); color: #E7E7EF; border-radius: var(--radius-l); padding: 6px 22px 18px; margin: 14px 0 18px; }
+.pushback-title { color: #C4B5FD; font-size: 11px; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700; padding: 16px 0 6px; }
+.pushback-layer { padding: 14px 0 16px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.pushback-layer:last-child { border-bottom: 0; padding-bottom: 4px; }
+.pushback-q { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 10px; font-style: italic; font-size: 14.5px; color: #E7E7EF; line-height: 1.5; }
+.pushback-num { display: inline-flex; flex: 0 0 auto; width: 24px; height: 24px; border-radius: 50%; background: var(--purple); color: #FFF; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; font-style: normal; margin-top: 1px; }
+.pushback-a { padding-left: 36px; font-size: 14px; color: #BDBDC9; line-height: 1.6; }
+.pushback-a strong { color: #FFF; font-weight: 600; }
+.pushback-a .label { display: inline-block; font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: #F472B6; margin-right: 8px; font-weight: 700; }
+
+/* mnemonic */
+.mnemonic { display: flex; gap: 12px; margin: 22px 0 16px; flex-wrap: wrap; }
+.mnemonic .chip { background: var(--ink); color: #FFF; padding: 10px 18px; border-radius: 999px; font-family: "Charter", Georgia, serif; font-weight: 700; font-size: 16px; letter-spacing: 0.02em; display: flex; align-items: center; gap: 8px; }
+.mnemonic .chip .chip-n { font-size: 11px; opacity: 0.55; font-family: -apple-system, sans-serif; letter-spacing: 0.1em; }
+.mnemonic .plus { align-self: center; color: var(--muted); font-size: 18px; }
+
+/* footer */
+footer { padding: 40px 0; background: var(--ink); color: rgba(255,255,255,0.7); text-align: center; font-size: 13px; }
+footer a { color: #C4B5FD; }
+
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <span class="tag">Final interview prep · Pete Photinos · Round 3</span>
+    <h1>Not a measurement tool.<br/>A growth engine.</h1>
+    <p class="lede">This is the reframe everything else hangs off. Mutinex gives every person responsible for growth — CMO, CFO, CEO, board — instant, credible answers to the questions that determine how money gets invested. Pete wants to hear you <em>understand</em> that, not recite it.</p>
+    <div class="quote">
+      "The product we're building sits at a genuinely rare intersection — the most accurate measurement science in the world, meeting a real-time system of action that tells every person in a marketing organisation exactly what to do with that knowledge."
+      <cite>— Peter Photinos, on his CPO promotion</cite>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="container">
+    <button data-tab="value" class="active">Value spine</button>
+    <button data-tab="mission">Mission</button>
+    <button data-tab="pete">Pete</button>
+    <button data-tab="product">Product depth</button>
+    <button data-tab="drill">5-layer drill</button>
+    <button data-tab="sim">Pete simulator</button>
+    <button data-tab="opener">Opener &amp; phrases</button>
+    <button data-tab="ask">Ask Pete</button>
+    <button data-tab="checklist">Final checklist</button>
+  </div>
+</nav>
+
+<main class="container">
+
+<!-- VALUE SPINE -->
+<section id="value">
+  <span class="eyebrow">00 — The value spine</span>
+  <h2>Five ways Mutinex drives value</h2>
+  <p class="value-intro">Before anything else, this. If you can only land one thing in the interview, land the value — not the product. Every technical answer, every product story, every case study should ladder back to one of these five. They are what a buyer is actually paying for.</p>
+
+  <div class="mnemonic">
+    <span class="chip"><span class="chip-n">01</span>Return</span>
+    <span class="plus">+</span>
+    <span class="chip"><span class="chip-n">02</span>Speed</span>
+    <span class="plus">+</span>
+    <span class="chip"><span class="chip-n">03</span>Protection</span>
+    <span class="plus">+</span>
+    <span class="chip"><span class="chip-n">04</span>Seat</span>
+    <span class="plus">+</span>
+    <span class="chip"><span class="chip-n">05</span>Truth</span>
+  </div>
+
+  <div class="callout purple">
+    <h4>If forced to three — pick Return, Seat, Truth</h4>
+    <p style="margin:0;">Pete's Round 2 feedback was explicit: the value flows beyond the marketing team. Return (for the CFO), Seat (for the CMO — and Pete), Truth (for the CEO and board). Speed and Protection are consequences of those three working together. Lead with causes, not consequences.</p>
+  </div>
+
+  <div class="value-table-wrap">
+    <table class="value-table">
+      <thead>
+        <tr>
+          <th>Value</th>
+          <th>Why it matters / status quo</th>
+          <th>Stats that prove the weight</th>
+          <th>How Mutinex delivers it</th>
+          <th>Products</th>
+          <th>Customer example</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="value-label"><div class="num">01</div><div class="name">Return</div><div class="sub">More growth from the same spend</div></td>
+          <td class="why-cell">Budget is allocated by committee advocacy, channel bias and last year's plan ± 5%. Agency reports are channel-level and can't be portfolio-neutral. Every wasted dollar compounds annually because bad allocation persists when there's no neutral evidence to challenge it.</td>
+          <td class="stats-cell"><ul><li><strong>15–25%</strong> ROI improvement across client base</li><li><strong>$5–10M</strong> recovered on a $50M budget</li><li><strong>$7.5B+</strong> marketing spend analysed on the platform</li><li><strong>60%</strong> of retail media spend diverted from other budgets without evidence (IAB AU 2024)</li></ul></td>
+          <td class="how-cell">Replaces advocacy with evidence. The loudest voice in the room stops winning — the best-performing channel does. The CMO walks into annual planning with an auditable ROI map, not a deck shaped by brand manager politics. Emotional shift: from defending last year to proposing next year's bets with conviction.</td>
+          <td class="prod-cell"><ul><li>Theseus</li><li>Campaign Varying Model</li><li>GrowthOS</li></ul></td>
+          <td class="case-cell"><div class="case-name">Domino's</div><div class="case-lede">QSR category leader. Tight margins, complex promo mechanics, portfolio-level ROI discipline.</div></td>
+        </tr>
+        <tr>
+          <td class="value-label"><div class="num">02</div><div class="name">Speed</div><div class="sub">Decisions at market speed, not reporting speed</div></td>
+          <td class="why-cell">Traditional MMM is annual or quarterly. Every new question = a new agency brief = 2–4 weeks. The cultural moment has passed by the time the insight arrives. Teams stop asking questions because the answer takes too long — marketing gets consulted less and less.</td>
+          <td class="stats-cell"><ul><li><strong>58 seconds</strong> average to answer a strategic question</li><li><strong>2,000</strong> complex questions answered across customer base every two weeks</li><li>Onboarding cut <strong>120 → 72 days</strong>, targeting sub-20</li><li>Cultural moments peak in days — legacy cycles are an order of magnitude too slow</li></ul></td>
+          <td class="how-cell">Shifts the culture from "analyst gate" to "self-serve." Teams ask more questions because they can. CMOs stop being embarrassed that simple questions take weeks. In-season reallocation becomes a real capability, not a theory. Facts arrive at the speed the market moves.</td>
+          <td class="prod-cell"><ul><li>MAITE</li><li>Action Plans</li><li>GrowthOS</li></ul></td>
+          <td class="case-cell"><div class="case-name">REA Group</div><div class="case-lede">Tech-native, digital-first, fast-cycle property market. The archetype for in-season decision velocity.</div></td>
+        </tr>
+        <tr>
+          <td class="value-label"><div class="num">03</div><div class="name">Protection</div><div class="sub">Marketing as investment portfolio, not cost centre</div></td>
+          <td class="why-cell">Marketing is first to be cut in downturns because it looks discretionary. CFO asks "what if we cut 20%?" — CMO can't answer with evidence, hedges, budget gets cut. Last-touch attribution made marketing smaller in the boardroom. CMO tenure is short partly because they can't defend investment.</td>
+          <td class="stats-cell"><ul><li>CMO tenure <strong>3.5 years</strong> — shortest of the C-suite</li><li>Mondelez Q1 2025 volume <strong>-3.5%</strong> under price pressure — the exact scenario unprotected budgets get cut</li><li>Cocoa at <strong>2x</strong> historical prices</li><li>Marketing budgets typically cut <strong>5–15%</strong> in downturn years — businesses with evidence hold the line</li></ul></td>
+          <td class="how-cell">Produces the econometric counterfactual — <em>"without brand investment, volume would have declined X% further."</em> Marketing walks into CFO meetings with proof, not hope. The conversation shifts from "can we justify this?" to "how much more should we compound?" Facts replace anxiety.</td>
+          <td class="prod-cell"><ul><li>Theseus</li><li>Open MMM Validation Framework</li><li>GrowthOS</li></ul></td>
+          <td class="case-cell"><div class="case-name">Alinta Energy</div><div class="case-lede">Signed a 2-year extension with Mutinex. Utilities CFO scrutiny is ruthless — a multi-year renewal is the strongest possible protection signal.</div></td>
+        </tr>
+        <tr>
+          <td class="value-label"><div class="num">04</div><div class="name">Seat</div><div class="sub">The CMO becomes a peer at the decision table</div></td>
+          <td class="why-cell">CMOs present marketing plans quarterly then disappear from the rooms where pricing, product and commercial strategy get decided. The board asks growth questions; the CFO owns the narrative; the CMO provides flavour. Marketing is subordinate to finance in the room — despite owning the most volatile lever in the P&amp;L.</td>
+          <td class="stats-cell"><ul><li>CMO tenure <strong>3.5 years</strong> — directly correlated with lack of commercial credibility</li><li>Most CMOs are <strong>not</strong> on the CEO succession path in ASX100 companies</li><li>~<strong>36</strong> complex board questions before credibility erodes under status quo</li></ul></td>
+          <td class="how-cell">The CMO stops being the person who goes away and comes back with a report. They become the person who answers live, with data equal to or better than the CFO's. Different decisions get made — because marketing intelligence is in the room <em>when</em> pricing, product and M&amp;A conversations happen.</td>
+          <td class="prod-cell"><ul><li>MAITE</li><li>Action Plans</li><li>GrowthOS</li></ul></td>
+          <td class="case-cell"><div class="case-name">Mycar</div><div class="case-lede">Mutinex-published case study: "Beyond the CMO — how marketing leaders earn influence." Direct example of the seat value in action.</div></td>
+        </tr>
+        <tr>
+          <td class="value-label"><div class="num">05</div><div class="name">Truth</div><div class="sub">One independent source above the conflicted ones</div></td>
+          <td class="why-cell">Agencies measure the media they buy. Platforms measure themselves. Retailers report their own retail media effectiveness. Four or five self-interested measurement layers inside every organisation. The CEO ends up with conflicting numbers and defaults to averaging across political sources — no one's version of the truth.</td>
+          <td class="stats-cell"><ul><li>Retail media <strong>~$1B</strong> in ANZ, growing <strong>20%+</strong> annually</li><li>Cartology <strong>~$750M</strong> reports its own incrementality</li><li>Google &amp; Meta self-attribute <strong>~60%</strong> of digital spend inside walled gardens</li><li><strong>60%</strong> of retail media spend diverted from other channels despite conflicted attribution</li></ul></td>
+          <td class="how-cell">Sits structurally above every conflicted layer as a neutral arbitrator. The CEO and board get one defensible number instead of a politically-averaged compromise. Open MMM Validation Framework means any stakeholder can audit the methodology. Transparency beats assertion. Trust is earned, not declared.</td>
+          <td class="prod-cell"><ul><li>Theseus + Open MMM Validation Framework</li><li>DataOS</li><li>GrowthOS</li></ul></td>
+          <td class="case-cell"><div class="case-name">Optus</div><div class="case-lede">Classic multi-agency, multi-platform telco architecture. Every measurement layer has a conflicted story — the archetype for neutral arbitration.</div></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CASE STUDY DROPDOWNS -->
+  <div class="cases-section">
+    <h3>Customer stories — full context</h3>
+    <p style="color: var(--muted); font-size: 14.5px; margin-bottom: 18px;">Click each card. These are the worked examples to have ready if Pete asks "give me a real one." Where specific client metrics aren't publicly authorised, I've marked what's representative of the client-base benchmark vs what's publicly verifiable.</p>
+
+    <!-- DOMINO'S -->
+    <div class="case-card" data-case="dominos">
+      <div class="case-head" onclick="toggleCase('dominos')">
+        <span class="case-pill">Return</span>
+        <div><div class="case-title">Domino's Pizza Enterprises</div><div class="case-meta">QSR · Publicly listed (ASX:DMP) · ~$2.4B revenue · Multi-market</div></div>
+        <div class="chev">⌄</div>
+      </div>
+      <div class="case-body"><div class="case-body-inner">
+        <h4>Why Domino's exemplifies the Return value</h4>
+        <p>Domino's Pizza Enterprises operates in a category with structurally thin margins — QSR EBIT sits in the 7–9% range across most markets. That margin profile means a 15–25% improvement in working media productivity isn't a nice-to-have — it's one of the most commercially leveraged investments the business can make. Every percentage point of media efficiency drops straight to EBIT, because there's no volume-margin trade-off in play: Domino's isn't choosing between selling more pizzas and charging more for them, it's choosing which marketing mechanics actually drove the order.</p>
+
+        <h4>The measurement problem in QSR specifically</h4>
+        <p>Three reasons this category is unusually hard to measure without proper MMM, and unusually valuable once it's measured:</p>
+        <ul>
+          <li><strong>Promotional mechanics dominate.</strong> 2-for-1 Tuesdays, $5 Sundays, loyalty-app-only deals, last-minute same-day discounts. Marketing claims the promo drove volume; Finance claims the deal-hungry customers would have bought anyway. Without MMM, that argument is unwinnable — and it gets re-litigated every quarter.</li>
+          <li><strong>Local store marketing is invisible to channel attribution.</strong> Flyer drops, local sponsorships, catchment-level digital — classic MMM territory, invisible to last-touch platforms.</li>
+          <li><strong>Weather, day-of-week, event-day effects are massive.</strong> State of Origin, the AFL Grand Final, a cold wet Tuesday — these move pizza volume more than most marketing. An MMM that can't decompose these from media effect is useless.</li>
+        </ul>
+
+        <h4>Why the 15–25% ROI benchmark matters here</h4>
+        <p>On a marketing budget reasonably estimated at $80–120M AUD for Domino's ANZ, a 15–25% efficiency gain is $12–30M of working media redirected to higher-ROI channels per year. That's a number the CFO can audit in sales outcomes. It's also the size of number that makes Mutinex pay for itself many times over in a single planning cycle.</p>
+
+        <div class="pushback">
+          <div class="pushback-title">Pete's drill — three layers deeper</div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">1</span>"Every MMM vendor claims ROI uplift. Why should I believe yours?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>You shouldn't believe ours more than theirs — you should <strong>demand the test</strong>. Mutinex publishes the Open MMM Validation Framework: 33% error reduction versus Google Meridian, externally replicable. The uplift claim isn't the proof. The published test is. Every vendor that refuses to publish is telling you something about their confidence in the number.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">2</span>"Fine — 33% error reduction. But reducing error on a bad baseline still gives me a bad number."</div>
+            <div class="pushback-a"><span class="label">Landing</span>The baseline moves constantly — weather, promos, Grand Finals, rate moves. The 33% is measured specifically against the hardest decomposition problem: <strong>isolating media effect from baseline drivers</strong>. That's the number a CFO cares about, because that's the number that survives the "it would've sold anyway" argument in the next planning meeting.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">3</span>"So the real sell isn't 'we're more accurate.' It's 'we win the argument against Finance.' That's a sales problem, not a measurement problem."</div>
+            <div class="pushback-a"><span class="label">Landing</span>Both — and they're inseparable. Accuracy is necessary but not sufficient. What makes Return the hero value isn't the decimal point, it's that the marketing team walks into the next budget meeting with numbers Finance can audit without re-doing the maths. <strong>Measurement that doesn't survive the CFO isn't measurement — it's decoration.</strong></div>
+          </div>
+        </div>
+
+        <div class="pitch-box">
+          <strong>The one-breath pitch for Pete</strong>
+          Domino's is the archetype for Return. Thin-margin QSR with complex promotional mechanics, sensitive baseline drivers and local-market activity that channel attribution can't see. Every percentage point of media efficiency falls to EBIT. The 15–25% ROI benchmark represented across our client base is commercially meaningful at Domino's scale — it's tens of millions of dollars of working media operating harder, every year.
+        </div>
+
+        <div class="caveat">
+          <strong>Honest caveat:</strong> Don't quote Domino's-specific numbers you haven't been authorised to. Frame the 15–25% as the published client-base benchmark and say you'd want permission to share specifics as part of onboarding. That's the correct posture with a CPO.
+        </div>
+      </div></div>
+    </div>
+
+    <!-- REA -->
+    <div class="case-card" data-case="rea">
+      <div class="case-head" onclick="toggleCase('rea')">
+        <span class="case-pill">Speed</span>
+        <div><div class="case-title">REA Group</div><div class="case-meta">Digital property · ASX:REA · ~$1.45B revenue · &gt;50% operating margin</div></div>
+        <div class="chev">⌄</div>
+      </div>
+      <div class="case-body"><div class="case-body-inner">
+        <h4>Why REA exemplifies the Speed value</h4>
+        <p>REA operates realestate.com.au — the dominant Australian property platform — in a market that moves on weekly cycles, not quarterly ones. Interest rate announcements shift buyer behaviour inside 48 hours. Auction clearance rates change faster than any quarterly MMM refresh can track. The business competes with Domain for listings, for agent mindshare and for consumer attention simultaneously. Decision velocity isn't a preference — it's an operational requirement.</p>
+
+        <h4>Why traditional measurement doesn't suit this tempo</h4>
+        <ul>
+          <li><strong>Two-sided marketplace dynamics.</strong> REA markets both to consumers (buyers, renters) and to agents (the B2B paying customer). Those two motions have different funnels, different seasonality and different creative requirements. Channel-level MMM can't see either clearly.</li>
+          <li><strong>Seasonal spikes are short and sharp.</strong> The spring selling season (September–November) and the autumn secondary window are where most listings appear. An annual MMM refresh tells you what worked last spring — which is exactly what you can't optimise this spring.</li>
+          <li><strong>Digital-native leadership expects live data.</strong> At a business with 50%+ operating margin and a strong engineering culture, quarterly agency reports sit badly. The expected tempo is dashboard-speed.</li>
+        </ul>
+
+        <h4>Where the Speed value compounds at REA</h4>
+        <p>Three specific places where 58-second answers rewire decision-making:</p>
+        <ul>
+          <li>Live reallocation inside spring selling season — decisions made in week 3 of the season, not in the November debrief.</li>
+          <li>Real-time response to interest rate changes — when the RBA moves, the creative message and channel mix can pivot the same week, not the next quarter.</li>
+          <li>B2B vs B2C portfolio balance — MAITE can answer "did agent acquisition or consumer acquisition make more money this month?" as an on-demand question, not a planning exercise.</li>
+        </ul>
+
+        <div class="pushback">
+          <div class="pushback-title">Pete's drill — three layers deeper</div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">1</span>"Three weeks sounds fast. What's getting sacrificed on accuracy to get there?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>Nothing that wasn't already wrong. The three-month cycle isn't slower because it's more rigorous — it's slower because it's stitched together out of spreadsheets, agency turnaround and manual data pulls. Theseus runs the same Bayesian depth at <strong>cloud-compute speed</strong>. The saving is delivery overhead, not statistical rigour. The Open MMM Validation Framework exists precisely so that claim is testable, not assertable.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">2</span>"If speed is your edge, what happens when Meridian or someone else matches the delivery time?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>They can match the delivery, but <strong>speed isn't the moat — the behavioural change is</strong>. Once a CMO has 58-second answers, they stop running MMM as a quarterly report and start running it as a live decision tool. The dependency that builds isn't technical, it's operational — it shows up in budget meetings, in-quarter reallocations, board papers. Matching the feature doesn't reverse the operating rhythm a customer has already built around us.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">3</span>"So marketers turn to Mutinex when they're panicking. How do we build a durable business off panic?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>Panic is the acquisition moment. <strong>Cadence is the retention moment.</strong> The same CMO who signs in crisis renews in calm — because they now defend budgets monthly instead of annually, and the alternative is going back to agency decks. Alinta's two-year renewal in a volatile category is that pattern playing out: the category delivers regular shocks, and each one proves the ongoing value. Panic gets us in the door. Cadence is what makes us infrastructure.</div>
+          </div>
+        </div>
+
+        <div class="pitch-box">
+          <strong>The one-breath pitch for Pete</strong>
+          REA Group is the archetype for Speed. A two-sided digital marketplace in a market that moves on weekly cycles, with a digital-native culture that expects live answers. The value of MMM at REA isn't "better annual planning" — it's the ability to react to RBA announcements inside the same week and reallocate inside the spring selling season. Decision velocity is the compounding advantage.
+        </div>
+
+        <div class="caveat">
+          <strong>Honest caveat:</strong> Frame REA at the level of category-fit — a tech-native, fast-cycle marketplace — rather than making specific claims about their usage patterns unless you've been briefed on them in onboarding.
+        </div>
+      </div></div>
+    </div>
+
+    <!-- ALINTA -->
+    <div class="case-card" data-case="alinta">
+      <div class="case-head" onclick="toggleCase('alinta')">
+        <span class="case-pill">Protection</span>
+        <div><div class="case-title">Alinta Energy</div><div class="case-meta">Energy retailer · Owned by Chow Tai Fook Enterprises · ~1.1M customers · 2-year Mutinex renewal</div></div>
+        <div class="chev">⌄</div>
+      </div>
+      <div class="case-body"><div class="case-body-inner">
+        <h4>Why Alinta exemplifies the Protection value</h4>
+        <p>Alinta renewed its Mutinex contract with a <strong>two-year extension</strong> — a publicly reported signal. In the utilities category, that's the single most valuable piece of evidence that a measurement platform has survived sustained CFO scrutiny. Utilities CFOs don't renew discretionary software contracts on sentiment. They renew when the evidence base has demonstrably protected or grown marketing investment through multiple budget cycles.</p>
+
+        <h4>Why utilities is the ultimate test of the Protection value</h4>
+        <ul>
+          <li><strong>Commoditised product, emotionally low-salience.</strong> Electricity and gas are regulatorily near-identical across retailers. Marketing exists to drive switching, prevent churn and defend price — all intangible outcomes without proper measurement.</li>
+          <li><strong>Wholesale price volatility mirrors the cocoa dynamic.</strong> When wholesale energy spikes (as it did in 2022–2023 on gas prices), the CFO instinct is to cut marketing to preserve margin. But marketing is what protects the customer base through the price rise. Without MMM, that argument loses. With MMM, the counterfactual makes the case.</li>
+          <li><strong>Acquisition is expensive, retention is invisible.</strong> New-customer acquisition in energy costs $200–400 per customer depending on channel. Retention spend looks like "brand warm-glow" on a spreadsheet but structurally reduces churn by single-digit percentages — which is commercially enormous at 1.1M customers. MMM is the only way to prove retention ROI.</li>
+          <li><strong>Sports sponsorship justification.</strong> Alinta sponsors cricket broadcasting (Big Bash, Test matches via Seven West Media partnership historically). Sponsorship deals at this scale are a perennial boardroom debate — they look soft to finance. MMM with CVM-level granularity can isolate the incremental contribution of sponsored moments and defend (or recalibrate) the investment.</li>
+        </ul>
+
+        <h4>Why the 2-year extension is the killer evidence</h4>
+        <p>Most SaaS contracts renew on 12-month cycles. A 2-year extension means Alinta's CFO has agreed to forward-commit beyond a single planning cycle. That's only defensible if the measurement layer has demonstrably moved the commercial argument inside the business — if Mutinex has become infrastructure, not a tool. This is the durability proof that no one-off quote can match.</p>
+
+        <div class="pushback">
+          <div class="pushback-title">Pete's drill — three layers deeper</div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">1</span>"Selling protection is just selling fear. Where's the upside story?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>Protection isn't fear — it's the <strong>counterfactual, quantified</strong>. The upside is a number: "here's the $12M we would have cut, here's the churn we would have taken, here's the share we would have lost to the competitor who didn't cut." Fear is vague and gets argued away by optimists. A counterfactual with a dollar sign on it gets a signature from the CFO. CFOs don't buy fear — they buy the opposite of ambiguity.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">2</span>"If we're the insurance policy, how do I justify pricing to a CEO who doesn't think they're at risk?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>Every CEO thinks they're not at risk until a wholesale input spikes, a competitor cuts price, or a category entrant scales faster than expected. The pitch isn't "you're at risk now" — it's "<strong>when pressure comes, you either have the measurement layer to defend the right spend, or you cut instinctively and lose share for three years recovering it</strong>." Energy in 2022–2023 was the proof. Every category gets its version. Pricing is set against the size of the mistake we prevent.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">3</span>"What happens when our model tells a client to do something that turns out to be wrong?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>Then the Open MMM Validation Framework is what <strong>saves the relationship, not hides the mistake</strong>. If we published the model, published the error rate, and the client's decision was defensible against that published standard, we're in a conversation about refinement — not about whether Mutinex can be trusted. The transparency is the malpractice insurance for both sides. A vendor who can't handle being wrong shouldn't be measuring anything the board relies on.</div>
+          </div>
+        </div>
+
+        <div class="pitch-box">
+          <strong>The one-breath pitch for Pete</strong>
+          Alinta is the archetype for Protection. Utility CFOs renew contracts when the evidence base has demonstrably protected marketing investment through multiple budget cycles. A two-year extension in a commoditised category with volatile wholesale input prices is the strongest possible signal that Mutinex has moved from software to infrastructure in that business.
+        </div>
+
+        <div class="caveat">
+          <strong>Honest caveat:</strong> The 2-year extension is publicly reported. Other specifics — campaign outcomes, reallocation decisions — aren't. Lead with the renewal as the evidence and let it do the talking.
+        </div>
+      </div></div>
+    </div>
+
+    <!-- MYCAR -->
+    <div class="case-card" data-case="mycar">
+      <div class="case-head" onclick="toggleCase('mycar')">
+        <span class="case-pill">Seat</span>
+        <div><div class="case-title">Mycar</div><div class="case-meta">Auto services · formerly Kmart Tyre &amp; Auto · Wesfarmers-owned · ~270 stores · Published Mutinex case study</div></div>
+        <div class="chev">⌄</div>
+      </div>
+      <div class="case-body"><div class="case-body-inner">
+        <h4>Why Mycar exemplifies the Seat value</h4>
+        <p>Mycar is the customer Mutinex itself chose to publish a case study about, and the framing says everything: <em>"Beyond the CMO — how marketing leaders earn influence."</em> It's not a story about better reporting or tighter ROI. It's a story about the marketing function expanding its remit across the commercial side of the business. That is precisely the Seat value — the shift from CMO as report-writer to CMO as peer at the decision table.</p>
+
+        <h4>Why Mycar is the ideal proof point for this value</h4>
+        <ul>
+          <li><strong>The CCO role itself is the outcome.</strong> Mycar's commercial leadership structure includes a Chief Commercial Officer — marketing broadened into P&amp;L ownership, not narrowed into brand stewardship. That role structure is the organisational evidence of the Seat value being realised.</li>
+          <li><strong>Owned by Wesfarmers.</strong> One of Australia's most commercially disciplined holding companies (Bunnings, Kmart, Officeworks, Coles historically). Every investment must justify itself against the opportunity cost of other Wesfarmers capital deployment. Marketing at Mycar doesn't survive without commercial-grade evidence.</li>
+          <li><strong>Retention-dominated business model.</strong> Car servicing has a 6–12 month customer cycle and relatively low-salience purchase decision. The marketing value is subtle (keeping the brand top-of-mind for the next service) and requires measurement sophistication to surface.</li>
+          <li><strong>Rebrand journey.</strong> Mycar rebranded from Kmart Tyre &amp; Auto in 2018 — a significant investment in brand equity with long payback horizons. The measurement argument is essential to justifying that kind of investment multi-year.</li>
+        </ul>
+
+        <h4>What the Mutinex-published story reinforces</h4>
+        <p>The case study's framing — "Beyond the CMO" — isn't accidental. Mutinex deliberately chose to talk about the <em>role expansion</em> outcome, not the ROI uplift outcome. That's a signal about how Mutinex thinks about value: the uplift is expected; the real prize is the career and organisational trajectory it unlocks for the marketing leader. This is the exact argument Pete wants to hear you make.</p>
+
+        <div class="pushback">
+          <div class="pushback-title">Pete's drill — three layers deeper</div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">1</span>"Aren't we just giving CMOs better ammunition to protect bloated budgets?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>No — we give them the ammunition to <strong>defend the spend that's working and cut the spend that isn't</strong>. The Mycar story isn't "marketing protected its budget." It's "the CMO earned CCO responsibilities by participating in commercial conversations." If we were a budget-protection tool, Wesfarmers wouldn't have let it survive the capital allocation lens. Wesfarmers doesn't renew decoration — they renew infrastructure that makes decisions better.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">2</span>"If we succeed and marketing becomes more accountable, doesn't that shrink our pie rather than grow it?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>It grows it. <strong>Accountable marketing unlocks budget; unaccountable marketing invites cuts.</strong> CFOs don't cut accountable investments — they cut opacity. The category winners over the next five years are the CMOs who can walk into a capital allocation meeting and defend marketing as a P&amp;L line. That's a growth motion. Our total addressable value expands every time a CMO takes on pricing, range or commercial responsibilities — because they bring the measurement layer with them.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">3</span>"How do we stop CFOs from using Mutinex to cut marketing themselves?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>We don't — and we shouldn't. If the model shows a channel isn't working, <strong>the correct commercial decision is to cut it</strong>. The Seat value isn't "defend marketing from Finance." It's "make marketing and Finance speak the same language." When they do, the argument shifts from how much to spend to where to invest — and in that argument marketing usually wins, because they're the function that can answer where growth comes from. A CFO who cuts accountable marketing is a CFO cutting growth, and that's a board conversation, not a Mutinex problem.</div>
+          </div>
+        </div>
+
+        <div class="pitch-box">
+          <strong>The one-breath pitch for Pete</strong>
+          Mycar is the archetype for Seat — and Mutinex chose them as the customer to publish this story about. The framing isn't "we got better ROI." The framing is "the marketing leader expanded influence across the commercial function because they had the evidence base to participate in P&amp;L-level conversations." That's the structural shift in who sits at the decision table, proved in an actual customer story.
+        </div>
+
+        <div class="caveat">
+          <strong>Reference:</strong> This is a live Mutinex-published case study at <em>mutinex.co/beyond-the-cmo-how-marketing-leaders-earn-influence</em>. Read it before the interview if you can — it's the one piece of content that most directly rehearses this argument.
+        </div>
+      </div></div>
+    </div>
+
+    <!-- OPTUS -->
+    <div class="case-card" data-case="optus">
+      <div class="case-head" onclick="toggleCase('optus')">
+        <span class="case-pill">Truth</span>
+        <div><div class="case-title">Optus</div><div class="case-meta">Telco · Owned by Singtel · #2 Australian telco · ~10M customers · Multi-agency/platform estate</div></div>
+        <div class="chev">⌄</div>
+      </div>
+      <div class="case-body"><div class="case-body-inner">
+        <h4>Why Optus exemplifies the Truth value</h4>
+        <p>Optus is the archetype of an organisation where every measurement layer in the marketing stack has a conflict of interest. Media agency (measuring the media it buys). Google and Meta (self-attributing walled gardens that account for ~60% of digital spend). Retail media from Woolworths Cartology, Coles 360 and Amazon (reporting their own incrementality on the retail media they sell). Platform DSPs (attributing to themselves). At Optus scale, that's five self-interested measurement stories competing for budget credit in every boardroom conversation.</p>
+
+        <h4>Why telcos are the hardest category for "one number the CEO can trust"</h4>
+        <ul>
+          <li><strong>CAC-intensive economics.</strong> Telco customer acquisition costs run $150–400 depending on product and channel. Every acquisition channel has commercial incentive to claim attribution credit. Without a neutral layer, the CFO is averaging across sources that each profit from being believed.</li>
+          <li><strong>Cross-sell and retention complexity.</strong> Mobile, broadband, business, roaming, handsets — a single household can hold multiple Optus products. Channel-level attribution can't disentangle which marketing moved which product, so portfolio decisions default to gut and history.</li>
+          <li><strong>Post-2022 trust imperative.</strong> Following the 2022 data breach, brand trust at Optus became a board-level governance issue. That elevated scrutiny of all marketing and brand investment. The independence of measurement became a governance question, not just a CMO question.</li>
+          <li><strong>Singtel ownership.</strong> Parent company oversight means capital allocation decisions — including marketing — get viewed through a holding-company lens. That requires evidence formats Singtel's own CFO function can audit without needing to understand Australian media market nuances.</li>
+        </ul>
+
+        <h4>Why Optus is representative (not unique)</h4>
+        <p>Any large ASX-listed advertiser with multi-agency and multi-platform complexity faces the same Truth problem — TPG Telecom, the major banks, the supermarket duopoly. Optus is a clean example because the complexity is visible from outside and the post-2022 trust backdrop makes the governance dimension explicit. Substitute TPG or ING if the conversation calls for it.</p>
+
+        <div class="pushback">
+          <div class="pushback-title">Pete's drill — three layers deeper</div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">1</span>"Publishing test results sounds noble. What stops any competitor from doing the same?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>Nothing — and that's the point. <strong>The Open MMM Validation Framework is deliberately not proprietary.</strong> We don't want to be the only vendor publishing. We want to be the first, and we want the category to follow. The moat isn't secrecy — it's that we set the standard and now everyone else operates relative to it. Being first to transparency is a positioning moat, not a technology one, and positioning moats compound because clients remember who forced the category open.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">2</span>"If transparency is the moat, what happens when someone more transparent shows up?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>They'd have to out-publish us on the hardest dimension: <strong>independence from media sale</strong>. Google, Meta, agencies, retail media networks — none of them can credibly do that without structural conflict. A genuinely independent new entrant would be welcome; they validate the category. But the durable advantage is that we were the neutral arbitrator while the category was still arguing about whether it needed one. That's a customer-trust position, not a feature position — new entrants don't catch up to trust the way they catch up to features.</div>
+          </div>
+          <div class="pushback-layer">
+            <div class="pushback-q"><span class="pushback-num">3</span>"Henry calls himself a 'statistical witch doctor hunter.' Isn't that just marketing for trust?"</div>
+            <div class="pushback-a"><span class="label">Landing</span>It is marketing — and it's earned marketing, because it's backed by published tests anyone can replicate. Every measurement vendor claims trust. Very few invite external replication. <strong>The witch-doctor framing is uncomfortable on purpose — it forces the category to take sides.</strong> Either you publish the validation, or you're the witch doctor. That's the game Henry's playing, and it's a game Mutinex can only play because the underlying maths actually holds up. If it didn't, the rhetoric would be suicide.</div>
+          </div>
+        </div>
+
+        <div class="pitch-box">
+          <strong>The one-breath pitch for Pete</strong>
+          Optus is the archetype for Truth. Five self-interested measurement layers competing for attribution credit — media agency, Google, Meta, Cartology, platform DSPs. A CFO and a board can't average their way to a defensible growth number across five conflicted sources. Mutinex sits above all of them as the neutral arbitrator. Post-2022, that independence isn't a nice-to-have for a business like Optus — it's a governance requirement.
+        </div>
+
+        <div class="caveat">
+          <strong>Honest caveat:</strong> I'm using Optus as a representative archetype rather than quoting specific engagement details. If Pete presses for specifics, the correct answer is that you'd want to understand their configuration as part of onboarding — don't overstep what's publicly known.
+        </div>
+      </div></div>
+    </div>
+
+  </div>
+
+  <div class="callout green" style="margin-top: 30px;">
+    <h4>Landing the spine in the interview</h4>
+    <p style="margin:0;">If Pete asks "what does Mutinex do for a business?" — your answer is: <em>"Mutinex gets businesses more return from the same marketing spend, puts the CMO at the decision table as a peer to the CFO, and gives the board one independent source of truth on how growth is actually happening. Everything else — the speed, the product depth, the methodology — is what makes those three things possible."</em> Three words to hold in your head through five layers of "and why?": <strong>Return. Seat. Truth.</strong></p>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section id="mission">
+  <span class="eyebrow">01 — Mission</span>
+  <h2>The reframe you must own</h2>
+  <p>This is the single most important shift from Round 2. Pete's feedback: <em>stop describing Mutinex as a measurement tool</em>. The value flows to CFOs, CEOs and boards — not just CMOs and media leads. If you revert to "MMM platform", you've lost the room.</p>
+
+  <div class="reframe">
+    <div class="side old">
+      <h4>What Mutinex ISN'T</h4>
+      <ul>
+        <li>A marketing mix modelling platform</li>
+        <li>An attribution tool for media teams</li>
+        <li>A smarter reporting layer</li>
+        <li>A better way to allocate media budget</li>
+        <li>A replacement for Wavemaker</li>
+      </ul>
+    </div>
+    <div class="arrow">→</div>
+    <div class="side new">
+      <h4>What Mutinex IS</h4>
+      <ul>
+        <li>A growth engine for the whole business</li>
+        <li>A Bloomberg terminal for growth decisions</li>
+        <li>Operating infrastructure for the C-suite</li>
+        <li>The first system that gives CMOs a seat at the decision table</li>
+        <li>A category of one — "Business Answers Modelling"</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>The boardroom shift</h3>
+  <p>The CMO stops being the person who goes away and comes back with a report. They become a peer at the table — with data better than the CFO's.</p>
+
+  <div class="boardroom">
+    <svg viewBox="0 0 680 220" xmlns="http://www.w3.org/2000/svg">
+      <!-- OLD WORLD -->
+      <rect x="10" y="20" width="300" height="180" rx="14" fill="#FEE2E2" stroke="#FCA5A5"/>
+      <text x="160" y="50" text-anchor="middle" font-family="Charter,Georgia,serif" font-size="16" font-weight="700" fill="#B91C1C">BEFORE MUTINEX</text>
+      <!-- boardroom table -->
+      <ellipse cx="160" cy="130" rx="90" ry="30" fill="#FCA5A5" opacity="0.4"/>
+      <!-- CFO at table -->
+      <circle cx="110" cy="120" r="12" fill="#1D4ED8"/>
+      <text x="110" y="158" text-anchor="middle" font-size="10" fill="#1E3A8A" font-weight="600">CFO</text>
+      <!-- CEO at table -->
+      <circle cx="160" cy="115" r="12" fill="#111827"/>
+      <text x="160" y="153" text-anchor="middle" font-size="10" fill="#111827" font-weight="600">CEO</text>
+      <!-- Board at table -->
+      <circle cx="210" cy="120" r="12" fill="#4B5563"/>
+      <text x="210" y="158" text-anchor="middle" font-size="10" fill="#374151" font-weight="600">Board</text>
+      <!-- CMO outside -->
+      <circle cx="40" cy="170" r="12" fill="#BE185D" stroke="#FCA5A5" stroke-width="2" stroke-dasharray="2,2"/>
+      <text x="40" y="195" text-anchor="middle" font-size="10" fill="#831843" font-weight="600">CMO (waiting)</text>
+      <line x1="55" y1="165" x2="90" y2="135" stroke="#BE185D" stroke-dasharray="3,3" stroke-width="1.5"/>
+      <text x="75" y="195" text-anchor="middle" font-size="9" fill="#831843" font-style="italic">Report in 2 weeks</text>
+
+      <!-- arrow -->
+      <path d="M 330 110 L 365 110 L 360 105 M 365 110 L 360 115" stroke="#5B21B6" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+      <!-- NEW WORLD -->
+      <rect x="380" y="20" width="290" height="180" rx="14" fill="#D1FAE5" stroke="#6EE7B7"/>
+      <text x="525" y="50" text-anchor="middle" font-family="Charter,Georgia,serif" font-size="16" font-weight="700" fill="#047857">WITH MUTINEX</text>
+      <ellipse cx="525" cy="130" rx="110" ry="34" fill="#6EE7B7" opacity="0.4"/>
+      <circle cx="460" cy="120" r="12" fill="#1D4ED8"/>
+      <text x="460" y="158" text-anchor="middle" font-size="10" fill="#1E3A8A" font-weight="600">CFO</text>
+      <circle cx="510" cy="115" r="12" fill="#111827"/>
+      <text x="510" y="153" text-anchor="middle" font-size="10" fill="#111827" font-weight="600">CEO</text>
+      <circle cx="560" cy="120" r="12" fill="#4B5563"/>
+      <text x="560" y="158" text-anchor="middle" font-size="10" fill="#374151" font-weight="600">Board</text>
+      <!-- CMO at table -->
+      <circle cx="610" cy="115" r="12" fill="#BE185D"/>
+      <text x="610" y="153" text-anchor="middle" font-size="10" fill="#831843" font-weight="600">CMO</text>
+      <!-- Mutinex glow -->
+      <circle cx="610" cy="115" r="20" fill="none" stroke="#5B21B6" stroke-width="1.5" opacity="0.4"/>
+      <text x="525" y="195" text-anchor="middle" font-size="11" fill="#047857" font-style="italic" font-weight="600">Answers live, in 58 seconds</text>
+    </svg>
+  </div>
+
+  <h3>The "36 questions" clock</h3>
+  <p>Average CMO tenure is 3.5 years. That's roughly 36 complex board questions before credibility erodes. Every hesitation costs one. Mutinex turns that from a drain into a flywheel.</p>
+
+  <div class="tenure card-tight">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <div>
+        <strong>36 complex questions</strong>
+        <div style="font-size: 13px; color: var(--muted);">before a CMO's credibility runs out</div>
+      </div>
+      <div style="font-size: 13px; color: var(--muted);"><span id="tenure-used">6</span> of 36 used</div>
+    </div>
+    <div class="tenure-bar" id="tenure-bar"></div>
+  </div>
+
+  <h3>Category of one: Business Answers Modelling</h3>
+  <p>Henry deliberately coined <strong>BAM — Business Answers Modelling</strong> (not Marketing Mix Modelling) to signal category creation. Mutinex isn't in the MMM bucket. It's the first system that answers business-level growth questions across a whole enterprise.</p>
+
+  <div class="stat-row">
+    <div class="stat"><div class="num">58s</div><div class="label">average time to answer a complex strategic question</div></div>
+    <div class="stat"><div class="num">2,000</div><div class="label">complex financial questions answered across customer base every two weeks</div></div>
+    <div class="stat"><div class="num">$7.5B+</div><div class="label">in marketing spend analysed on the platform</div></div>
+    <div class="stat"><div class="num">150%</div><div class="label">year-on-year growth (Dec 2025)</div></div>
+  </div>
+
+  <div class="callout purple">
+    <h4>If you only say one thing all interview</h4>
+    <p style="margin:0;">"Mutinex is a growth engine. It gives every person responsible for growth — CMO, CFO, CEO, board — instant, credible answers to the questions that determine how money gets invested. It sits at the intersection of the most accurate measurement science available and a real-time system of action that tells people exactly what to do with that knowledge."</p>
+  </div>
+</section>
+
+<!-- PETE -->
+<section id="pete">
+  <span class="eyebrow">02 — Your interviewer</span>
+  <h2>Peter Photinos, CPO</h2>
+
+  <div class="card pete-card">
+    <div class="pete-avatar">PP</div>
+    <div>
+      <h3 style="margin-top:0;">Three years in. Just promoted. Personally built the product.</h3>
+      <p>Pete was promoted from Head of Data to Chief Product Officer (announced Mar/Apr 2026). He <strong>personally oversaw development</strong> of Theseus, the Campaign Varying Model, and Action Plans. When you talk about these products, you are talking about his work — not Mutinex's marketing collateral.</p>
+      <p><strong>Interview style:</strong> very direct. Asks "and why?" repeatedly. Drills five layers deep on every answer. Wants someone who sells the mission, not the features. Melbourne-based. Virtual interview.</p>
+      <p><strong>New dad.</strong> Daughter Juliette, 2–3 months old. He's made the effort to stay close to the work during a period that would justify checking out — respect that, don't reference it unless he does.</p>
+    </div>
+  </div>
+
+  <h3>What Pete said in his own words</h3>
+
+  <div class="card card-tight" style="background: var(--surface-2);">
+    <p style="font-style: italic; font-size: 17px; margin: 0;">"We're using this event to showcase our investment in robust model evaluation, moving beyond the <strong>'statistical witch doctor'</strong> approach of MMMs."</p>
+    <p style="font-size: 13px; color: var(--muted); margin: 10px 0 0;">Reject vendor magic. Embrace transparency and validation.</p>
+  </div>
+
+  <div class="card card-tight" style="background: var(--surface-2);">
+    <p style="font-style: italic; font-size: 17px; margin: 0;">"We know <strong>transparency is key</strong> for customers because they need to trust the model. If they trust the model, they'll evangelise the use of it within their organisations. Unless you're transparent about why the model is good — but also when it's bad — they're not going to be able to build that trust."</p>
+    <p style="font-size: 13px; color: var(--muted); margin: 10px 0 0;">Trust → evangelism → revenue. This is Pete's mental model of how product drives growth.</p>
+  </div>
+
+  <div class="card card-tight" style="background: var(--surface-2);">
+    <p style="font-style: italic; font-size: 17px; margin: 0;">"What the Mutinex team has built for marketers is the start of a <strong>big step change in how easy it is for marketers to do their job</strong>."</p>
+    <p style="font-size: 13px; color: var(--muted); margin: 10px 0 0;">He sees the product as category-defining simplicity — not sophistication for its own sake.</p>
+  </div>
+
+  <div class="callout amber">
+    <h4>What Pete is testing in this conversation</h4>
+    <p style="margin:0;">Can you articulate the mission at a philosophical and commercial level? Can you hold depth under pressure when he drills "and why?" five times? Can you talk about <em>his</em> products (Theseus, CVM, Action Plans) with genuine fluency, not rehearsed lines? Do you get that this is about the CFO, the CEO, the board — not the marketing team?</p>
+  </div>
+</section>
+
+<!-- PRODUCT DEPTH -->
+<section id="product">
+  <span class="eyebrow">03 — Product depth</span>
+  <h2>The three products Pete built</h2>
+  <p>Click each one. Read the body. The "Pete angle" box is what he personally cares about. The "CFO translate" box is how you'd make it land with a non-marketer. This is the section that will decide the interview.</p>
+
+  <!-- Theseus -->
+  <div class="product" data-product="theseus">
+    <div class="product-head" onclick="toggleProduct('theseus')">
+      <div>
+        <span class="pill">Foundation model</span>
+        <h3>Theseus</h3>
+        <div class="sub">The foundational AI model that powers GrowthOS. Sits underneath everything.</div>
+      </div>
+      <div class="chev">⌄</div>
+    </div>
+    <div class="product-body">
+      <div class="product-row"><div class="lbl">What it is</div><div class="val">A foundation AI model purpose-built for marketing mix modelling. DataOS ingests and labels data → <strong>Theseus processes it</strong> → GrowthOS surfaces outputs. Described as one of the most accurate and stable MMM models commercially available.</div></div>
+      <div class="product-row"><div class="lbl">Technical depth</div><div class="val">Validated against Mutinex's own <strong>Open MMM Validation Framework</strong> — the industry's first open-source, vendor-neutral testing toolkit. Any MMM solution can be tested against it, including competitors. That's the confidence move.</div></div>
+      <div class="product-row"><div class="lbl">Why accurate &amp; stable matters</div><div class="val">A model that wobbles every time new data comes in can't be trusted in a boardroom. Stability = defensibility. When a CFO asks "how do you know that number is right?", Theseus is the answer.</div></div>
+      <div class="product-row"><div class="lbl">Commercial story</div><div class="val">Theseus is the <strong>foundation of trust</strong>. It is what makes every answer defensible. Without it, MAITE is just a chatbot. With it, MAITE is a trusted growth advisor the CFO will accept as evidence.</div></div>
+      <div class="pete-angle"><strong>Pete's angle</strong>Accuracy ≠ a number on a slide. It's whether customers evangelise. Transparency about when the model is <em>bad</em>, not just good, is what earns internal trust. Reject the "statistical witch doctor" posture. Open-source validation is a moat built from confidence.</div>
+      <div class="cfo-translate"><strong>CFO translate</strong>"Theseus is the engine that decides which marketing actually drove revenue. We can show you, in a validation framework we publish publicly, how stable those answers are. When we say $1m of brand investment protected $14m of volume, that's the number we'd take to an auditor."</div>
+      <div class="callout purple">
+        <h4>If Pete asks: "What's Theseus?"</h4>
+        <p style="margin:0;">"Theseus is the foundation model that sits underneath GrowthOS. It's what makes every answer Mutinex gives defensible. The differentiator isn't just accuracy — it's stability when new data arrives, and the fact that it's validated in an open-source framework anyone can audit. That's what turns a model from a vendor claim into something a CFO will accept."</p>
+      </div>
+      <div class="callout amber">
+        <h4>If Pete asks: "How do you prove accuracy to a sceptical data scientist?"</h4>
+        <p style="margin:0;">"I'd show them the Open MMM Validation Framework — because that's what Mutinex did first. You don't claim accuracy, you publish the tests and invite competitors to run them. If someone's already built their own model, they'll recognise that gesture. It's the same thing software engineering learned with open source: the fastest way to earn trust is to show your working."</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CVM -->
+  <div class="product" data-product="cvm">
+    <div class="product-head" onclick="toggleProduct('cvm')">
+      <div>
+        <span class="pill">Patent-pending</span>
+        <h3>Campaign Varying Model (CVM)</h3>
+        <div class="sub">Moves past time-varying MMM to campaign-level granularity. Sets a new benchmark in measurement effectiveness.</div>
+      </div>
+      <div class="chev">⌄</div>
+    </div>
+    <div class="product-body">
+      <div class="product-row"><div class="lbl">What it is</div><div class="val">Evolves MMM from <strong>time-varying</strong> (does TV work on average?) to <strong>campaign-varying</strong> (did this Cadbury Easter campaign work harder than last year's?). Decomposes channel-level spend into its constituent attributes: <strong>Campaign, Format, Publisher</strong>.</div></div>
+      <div class="product-row"><div class="lbl">Technical depth</div><div class="val"><strong>33% predictive error reduction</strong> vs Google Meridian. Significantly more stable when new data arrives. Far less susceptible to noise. Resolves <strong>4,480 ROI characteristics</strong> across a typical four-year customer window — a <strong>2,082% increase</strong> in granularity over prior-generation MMM.</div></div>
+      <div class="product-row"><div class="lbl">What problem it solves</div><div class="val">Ends the frustration of knowing a channel works but not knowing <em>this</em> campaign worked. Gives creative investment a commercial justification. Lets CMOs prove premium campaigns (Cadbury &amp;MORE, Biscoff) produced margin-accretive growth, not just volume.</div></div>
+      <div class="product-row"><div class="lbl">Commercial story</div><div class="val">The difference between "our TV is 3x ROI" and "this Easter campaign worked 40% harder than last year's Christmas did, and the creative that carried it was format X on publisher Y". One is a benchmark. The other is a decision.</div></div>
+      <div class="pete-angle"><strong>Pete's angle</strong>His team called it "setting a new benchmark for data science innovation in marketing effectiveness." Described as "a pathway to marketing superintelligence." This is the product that proves Mutinex isn't copying Meridian — it's <em>ahead</em> of it.</div>
+      <div class="cfo-translate"><strong>CFO translate</strong>"We've moved measurement from 'TV works on average' to 'this exact campaign, on this exact publisher, in this exact week, delivered this exact return'. That's the level of granularity you need to stop treating marketing as a cost line and start treating it as a portfolio of discrete investment bets — each with its own return."</div>
+      <div class="callout purple">
+        <h4>If Pete asks: "What does CVM do that MMM can't?"</h4>
+        <p style="margin:0;">"MMM tells you whether a channel works. CVM tells you whether a specific campaign on that channel worked, in the specific week it ran, with the specific creative you used. That's a 2,082% jump in granularity — roughly 4,500 distinct ROI signals over four years instead of a couple of dozen. And it's 33% more accurate than Meridian while being more stable when new data comes in. That's not an incremental upgrade, that's a category step."</p>
+      </div>
+      <div class="callout amber">
+        <h4>If Pete asks: "Why is granularity a big deal commercially?"</h4>
+        <p style="margin:0;">"Because marketing portfolios are made of campaigns, not channels. A CMO doesn't decide 'should we do TV?' — they decide 'should we run a second wave of this creative, on these publishers, in March?'. CVM is the first model that gives an answer at the unit of the actual decision. That's what makes it an operating tool, not a reporting tool."</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Action Plans / MAITE -->
+  <div class="product" data-product="action">
+    <div class="product-head" onclick="toggleProduct('action')">
+      <div>
+        <span class="pill">Pete's vision</span>
+        <h3>Action Plans &amp; MAITE</h3>
+        <div class="sub">The shift from measurement to operating system. Tells you what to do next — not just what happened.</div>
+      </div>
+      <div class="chev">⌄</div>
+    </div>
+    <div class="product-body">
+      <div class="product-row"><div class="lbl">What it is</div><div class="val"><strong>Action Plans</strong> is prescriptive, not descriptive. The model doesn't just decompose the past — it generates a recommended action for the future. <strong>MAITE</strong> is the LLM-powered AI agent trained on each customer's own Mutinex model. It answers strategic questions in plain language, grounded in the model.</div></div>
+      <div class="product-row"><div class="lbl">Why it matters</div><div class="val">This is where Mutinex stops being a measurement company and becomes a <strong>growth company</strong>. The shift from "here's what happened" to "here's what to do next" is what turns a dashboard into an operating system.</div></div>
+      <div class="product-row"><div class="lbl">Decision velocity</div><div class="val">58-second average response time on a complex strategic question. 2,000 such questions answered across the customer base every two weeks. No briefing. No wait. No agency gate.</div></div>
+      <div class="product-row"><div class="lbl">WARC integration (Nov 2025)</div><div class="val">WARC's marketing effectiveness data now feeds directly into MAITE and GrowthOS. The AI doesn't just answer from your own model — it answers from your model <em>enriched with the industry's largest body of effectiveness research</em>. That's category advantage.</div></div>
+      <div class="product-row"><div class="lbl">Commercial story</div><div class="val">The whole C-suite gets growth answers on demand. A board member can ask a question. A brand manager can check a decision before they make it. A CFO can test whether a proposed cut is defensible. This is infrastructure, not reporting.</div></div>
+      <div class="pete-angle"><strong>Pete's angle</strong>This is his work. His vision. His quote on promotion was explicitly about "a real-time system of action that tells every person in a marketing organisation exactly what to do." Treat Action Plans as his thesis about what product should become — not as one more feature.</div>
+      <div class="cfo-translate"><strong>CFO translate</strong>"Every growth question your board can ask — 'what's our best channel for Q3?', 'how much did brand investment protect during the price increase?', 'what should we shift from TV to retail media?' — has an answer in under a minute, backed by a model and enriched by the world's largest effectiveness database. The CMO stops writing reports and starts making decisions in the room."</div>
+      <div class="callout purple">
+        <h4>If Pete asks: "Why is Action Plans different from a dashboard?"</h4>
+        <p style="margin:0;">"Because a dashboard tells you what happened. Action Plans tells you what to do. A dashboard needs an analyst to interpret it and a CMO to decide from it. Action Plans collapses that into one step — the recommendation comes out of the model, grounded in it, and it lands in front of whoever needs to make the call. That's the shift from reporting to operating infrastructure."</p>
+      </div>
+      <div class="callout amber">
+        <h4>If Pete asks: "Why Action Plans first, not more accuracy?"</h4>
+        <p style="margin:0;">"Because accuracy without access is useless. The most accurate model in the world still needs an analyst to run queries and a report cycle to deliver the answer. Action Plans is what makes the accuracy usable by everyone — the brand manager, the CFO, the CEO — not just the person who owns the model. That's where product turns into operating system."</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>How the three fit together</h3>
+  <div class="card">
+    <svg viewBox="0 0 680 180" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; display:block;">
+      <rect x="20" y="60" width="150" height="60" rx="10" fill="#EDE9FE" stroke="#5B21B6" stroke-width="1.5"/>
+      <text x="95" y="88" text-anchor="middle" font-family="Charter,Georgia,serif" font-size="15" font-weight="700" fill="#4C1D95">Theseus</text>
+      <text x="95" y="106" text-anchor="middle" font-size="11" fill="#6B21A8">Foundation &amp; trust</text>
+
+      <path d="M 170 90 L 220 90" stroke="#5B21B6" stroke-width="2" marker-end="url(#arrow1)"/>
+      <defs><marker id="arrow1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 9 3, 0 6" fill="#5B21B6"/></marker></defs>
+
+      <rect x="220" y="60" width="190" height="60" rx="10" fill="#FCE7F3" stroke="#BE185D" stroke-width="1.5"/>
+      <text x="315" y="88" text-anchor="middle" font-family="Charter,Georgia,serif" font-size="15" font-weight="700" fill="#831843">Campaign Varying Model</text>
+      <text x="315" y="106" text-anchor="middle" font-size="11" fill="#9D174D">Granularity &amp; decisions</text>
+
+      <path d="M 410 90 L 460 90" stroke="#5B21B6" stroke-width="2" marker-end="url(#arrow1)"/>
+
+      <rect x="460" y="60" width="200" height="60" rx="10" fill="#D1FAE5" stroke="#047857" stroke-width="1.5"/>
+      <text x="560" y="88" text-anchor="middle" font-family="Charter,Georgia,serif" font-size="15" font-weight="700" fill="#064E3B">Action Plans + MAITE</text>
+      <text x="560" y="106" text-anchor="middle" font-size="11" fill="#065F46">Prescription &amp; speed</text>
+
+      <text x="340" y="30" text-anchor="middle" font-size="12" fill="#6B6B83" font-style="italic">Trust earns usage. Granularity earns relevance. Prescription earns the boardroom.</text>
+      <text x="340" y="160" text-anchor="middle" font-size="12" fill="#6B6B83" font-style="italic">All three together = operating infrastructure for growth, not an MMM tool.</text>
+    </svg>
+  </div>
+</section>
+
+<!-- 5-LAYER DRILL -->
+<section id="drill">
+  <span class="eyebrow">04 — Five-layer drill</span>
+  <h2>The "and why?" simulator</h2>
+  <p>Pete will drill you. Pick a drill. Read Level 1. <strong>Answer out loud.</strong> Then hit "And why?" to reveal the next layer. The goal: make the chain come out of your mouth naturally, not from memory.</p>
+
+  <div class="drill">
+    <div class="drill-picker" id="drill-picker">
+      <button class="active" data-drill="mission">Core mission drill</button>
+      <button data-drill="theseus">Why Theseus matters</button>
+      <button data-drill="cvm">Why campaign-level granularity</button>
+      <button data-drill="action">Why Action Plans</button>
+      <button data-drill="diy">Why not build it internally</button>
+      <button data-drill="wavemaker">Why not just Wavemaker</button>
+    </div>
+
+    <div class="drill-stage" id="drill-stage"></div>
+
+    <div class="drill-actions">
+      <button class="btn btn-primary" id="drill-next">And why? →</button>
+      <button class="btn btn-secondary" id="drill-reset">Reset drill</button>
+      <button class="btn btn-ghost" id="drill-selftest">Toggle self-test mode</button>
+    </div>
+
+    <div class="selftest hidden" id="drill-selftest-pane" style="margin-top: 18px;">
+      <div style="font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Type your answer before revealing</div>
+      <textarea placeholder="Answer in your own words. Only then hit 'And why?' to compare."></textarea>
+    </div>
+  </div>
+
+  <div class="callout amber" style="margin-top: 20px;">
+    <h4>Rule for the drill</h4>
+    <p style="margin:0;">You only win the layer if you connect each answer back to a <strong>business outcome</strong>, not a feature. "Because it's faster" is a feature. "Because it compresses the decision cycle from weeks to days, which means in-season reallocation actually happens" is a business outcome.</p>
+  </div>
+</section>
+
+<!-- SIMULATOR -->
+<section id="sim">
+  <span class="eyebrow">05 — Pete-style simulator</span>
+  <h2>Scenario-based Q&amp;A drill</h2>
+  <p>Hit <strong>New question</strong>. Read it. Start the 60-second timer. Answer <em>out loud</em>. Then reveal the framework answer — and the likely "and why?" follow-up.</p>
+
+  <div class="sim-card" id="sim-card">
+    <div class="sim-category-picker" id="sim-cat">
+      <button class="active" data-cat="all">All</button>
+      <button data-cat="mission">Mission</button>
+      <button data-cat="product">Product</button>
+      <button data-cat="sales">Sales philosophy</button>
+      <button data-cat="case">Mondelez case</button>
+      <button data-cat="personal">Personal</button>
+      <button data-cat="hard">The hardest ones</button>
+    </div>
+
+    <div class="sim-meta">
+      <span id="sim-label">Hit "New question" to start</span>
+      <span class="sim-timer" id="sim-timer">0:00</span>
+    </div>
+
+    <div class="sim-q" id="sim-q">Click <strong>New question</strong> below. You'll see a question Pete might ask. Answer out loud before revealing.</div>
+
+    <div id="sim-reveal" class="hidden">
+      <div class="sim-answer" id="sim-answer"></div>
+      <div class="sim-followup hidden" id="sim-fu"></div>
+    </div>
+
+    <div class="sim-controls">
+      <button class="btn btn-primary" id="sim-new">New question</button>
+      <button class="btn btn-secondary" id="sim-start">Start 60s timer</button>
+      <button class="btn btn-secondary" id="sim-show">Reveal framework answer</button>
+      <button class="btn btn-ghost" id="sim-fubtn">And why?</button>
+    </div>
+  </div>
+</section>
+
+<!-- OPENER -->
+<section id="opener">
+  <span class="eyebrow">06 — Opener &amp; language</span>
+  <h2>Your two-minute opening</h2>
+  <p>Pete's feedback: the value proposition should come out naturally, not recited. This opener is designed to say in the first two minutes what took Round 2 thirty minutes to not say. <strong>Highlighted phrases</strong> are the ones to land hard.</p>
+
+  <div class="opener">
+    The way I think about what Mutinex does is this: it's the first time in most businesses that the person responsible for growth can <span class="mark">walk into a boardroom and answer a question from the CFO live</span> — with the same quality of data the CFO has, or better. That's not a measurement upgrade. <span class="kw">That's a structural shift in how decisions get made.</span> The CMO stops being the person who goes away and comes back with a report. <span class="mark">They become a peer at the table.</span> And I think that matters enormously — because the businesses that grow fastest are the ones where <span class="kw">growth intelligence is in the room when the decisions happen</span>, not waiting outside.
+  </div>
+
+  <h3>Say this, not that</h3>
+  <div class="phrases">
+    <div class="col bad">
+      <h4>❌ Never say</h4>
+      <ul>
+        <li>"Marketing mix modelling platform"</li>
+        <li>"Attribution tool"</li>
+        <li>"For marketing teams"</li>
+        <li>"Helps CMOs allocate budget"</li>
+        <li>"Dashboard" / "reporting"</li>
+        <li>"Competes with Wavemaker"</li>
+        <li>"I think"/"kind of"/"hopefully"</li>
+      </ul>
+    </div>
+    <div class="col good">
+      <h4>✓ Say instead</h4>
+      <ul>
+        <li>"Growth engine" / "Business Answers Modelling"</li>
+        <li>"Operating infrastructure for growth"</li>
+        <li>"For every person responsible for growth"</li>
+        <li>"Gives CMOs a seat at the decision table"</li>
+        <li>"Real-time system of action"</li>
+        <li>"Validates any agency relationship independently"</li>
+        <li>Short declarative sentences. Full stops.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Power phrases to drop deliberately</h3>
+  <div class="grid grid-2">
+    <div class="card card-tight">
+      <h4>On the product</h4>
+      <ul style="padding-left: 18px; margin: 0;">
+        <li>"Foundation of trust" (Theseus)</li>
+        <li>"Patent-pending granularity" (CVM)</li>
+        <li>"Prescription, not description" (Action Plans)</li>
+        <li>"Growth answers on demand"</li>
+      </ul>
+    </div>
+    <div class="card card-tight">
+      <h4>On the commercial shift</h4>
+      <ul style="padding-left: 18px; margin: 0;">
+        <li>"Structural shift in decision-making"</li>
+        <li>"Peer at the table"</li>
+        <li>"Compounded, not cut"</li>
+        <li>"Last inefficient economic market"</li>
+      </ul>
+    </div>
+    <div class="card card-tight">
+      <h4>On the sales motion</h4>
+      <ul style="padding-left: 18px; margin: 0;">
+        <li>"Never sell a feature"</li>
+        <li>"Sell the mission"</li>
+        <li>"Simple is harder than complex"</li>
+        <li>"Earns the right to the CMO's time"</li>
+      </ul>
+    </div>
+    <div class="card card-tight">
+      <h4>On your own story</h4>
+      <ul style="padding-left: 18px; margin: 0;">
+        <li>"I went to that depth because I wanted to understand"</li>
+        <li>"Test my understanding against real customer reactions"</li>
+        <li>"Internalised the reframe"</li>
+        <li>"Lean forward — that's when I know I understand it well enough to sell it"</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ASK PETE -->
+<section id="ask">
+  <span class="eyebrow">07 — Your questions for Pete</span>
+  <h2>What to ask him</h2>
+  <p>Pete is a CPO who just stepped into the role. He personally built the products. He's also a new dad. Your questions should show you understand his world. Pick 3–4. Don't try to ask them all.</p>
+
+  <div class="qpete">
+    <div class="cat">On the products he built</div>
+    <div class="q">"Action Plans feels like the thing that makes Mutinex go from measurement platform to operating system — the shift from here's what happened to here's what to do. What was the hardest part of building that? Because telling someone what to do is a much bigger claim than telling them what worked."</div>
+    <div class="why">Shows you've understood the philosophical leap, not just the feature list. Gives him room to talk about his own work.</div>
+  </div>
+
+  <div class="qpete">
+    <div class="cat">On the products he built</div>
+    <div class="q">"Theseus is described as one of the most accurate and stable MMM models commercially available. What does accuracy actually mean at Mutinex — how do you prove it to a technically sceptical buyer like a data scientist who has built their own models before?"</div>
+    <div class="why">Direct callback to his "statistical witch doctor" language. Signals you've done the work.</div>
+  </div>
+
+  <div class="qpete">
+    <div class="cat">On the products he built</div>
+    <div class="q">"CVM gave you a 33% predictive error reduction over Meridian and a 2,000% lift in granularity. Where do you personally think the next order-of-magnitude leap comes from — model architecture, data integration, or the interface layer with MAITE?"</div>
+    <div class="why">Numbers-literate, future-oriented. Invites him to speculate on his roadmap.</div>
+  </div>
+
+  <div class="qpete">
+    <div class="cat">On the company right now</div>
+    <div class="q">"Mutinex cut onboarding from 120 days to 72 and is aiming for sub-20. You're scaling headcount 40%, entering North America, and launching three major products. What's most likely to break right now — is it a product problem, a people problem, or a culture problem?"</div>
+    <div class="why">Shows you see the company, not just the product. Pete will have a view.</div>
+  </div>
+
+  <div class="qpete">
+    <div class="cat">On what he needs from sales</div>
+    <div class="q">"You've just stepped into CPO. The product is getting more sophisticated — Theseus, CVM, Action Plans — but the sales motion has to stay accessible to a CMO who's not a data scientist. Where does that tension live for you right now, and what do you need AEs to understand about the product that most of them probably don't?"</div>
+    <div class="why">Best single question you can ask. Lets him give you the answer to "what makes a great AE here". Use late.</div>
+  </div>
+
+  <div class="qpete">
+    <div class="cat">On what he needs from sales</div>
+    <div class="q">"Based on this conversation — where do you think I'd struggle in this role? I'd rather know now than find out six months in."</div>
+    <div class="why">Direct. Confident. Invites the honest answer. Use as your last or second-last question.</div>
+  </div>
+
+  <div class="qpete">
+    <div class="cat">Personal (use only if rapport is there)</div>
+    <div class="q">"You've just had a baby and been promoted to CPO — you've clearly stayed connected to the work in a period that would justify checking out. What keeps you engaged enough to stay close during that time?"</div>
+    <div class="why">Only if the conversation is warm. Gives him permission to talk about what he loves. Optional.</div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="checklist">
+  <span class="eyebrow">08 — Final checklist</span>
+  <h2>Last 30 minutes</h2>
+  <p>Glance at this right before the call. Tick them off as you go. Stop reading prep material 15 minutes before — your brain needs to settle, not cram.</p>
+
+  <div class="card">
+    <ul class="checklist" id="checklist">
+      <li><span class="box"></span><span class="text">Re-read the opener out loud once. Hit the highlighted phrases.</span></li>
+      <li><span class="box"></span><span class="text">Run the Core Mission drill end-to-end once, out loud.</span></li>
+      <li><span class="box"></span><span class="text">Say the three product one-liners: Theseus = foundation of trust. CVM = granularity at the unit of the decision. Action Plans = prescription, not description.</span></li>
+      <li><span class="box"></span><span class="text">Check you have 3–4 questions ready for Pete. Don't memorise — know which ones, let them come naturally.</span></li>
+      <li><span class="box"></span><span class="text">Put the "never say" list somewhere you'll glance: no "measurement tool", no "attribution", no "for marketers".</span></li>
+      <li><span class="box"></span><span class="text">Drink water. Stand up. Shake out. Smile before joining.</span></li>
+      <li><span class="box"></span><span class="text">Remember the personal note: Pete is a new dad, just promoted. He wants you to succeed. He's not out to break you.</span></li>
+      <li><span class="box"></span><span class="text">Breathe. Three slow ones before you say your first word. The quality of your first two minutes sets the ceiling on everything after.</span></li>
+    </ul>
+  </div>
+
+  <div class="callout green" style="margin-top: 28px;">
+    <h4>Your actual advantage</h4>
+    <p style="margin:0;">You already did the Mondelez depth. You already got the hard feedback. You already internalised the reframe. That means Pete is meeting a different Maddy than Round 2. Don't try to be someone new — just be the version of you that did the work. That's who he wants to hire.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    Built for Maddy · Final interview prep · April 2026<br/>
+    Growth engine, not a measurement tool. Sell the mission, not the features.
+  </div>
+</footer>
+
+<script>
+// ====== DATA ======
+
+const DRILLS = {
+  mission: {
+    title: "The core mission drill",
+    layers: [
+      { label: "Level 1 — What does Mutinex do?", text: "Mutinex gives every person responsible for growth — CMO, CFO, CEO, board — instant, credible answers to the questions that determine how money gets invested." },
+      { label: "Level 2 — And why does that matter?", text: "Because the speed of that answer determines whether the CMO has a seat at the decision table or is waiting outside the room. Average CMO tenure is 3.5 years — roughly 36 complex board questions before credibility erodes." },
+      { label: "Level 3 — And why does that matter?", text: "Because the businesses that grow fastest are the ones where growth intelligence is in the room when decisions happen. When the CFO treats marketing as a cost, it gets cut. When they see its returns as a lever, it gets invested in. Mutinex changes which conversation happens." },
+      { label: "Level 4 — And why does that matter?", text: "Because every business Mutinex serves becomes proof that growth decisions made with evidence outperform growth decisions made on instinct. Marketing budgets stop being cut and start being compounded. That's a flywheel — clients grow, reinvest, tell other CMOs." },
+      { label: "Level 5 — And why does that matter?", text: "Because the marketing and media market is the last inefficient economic market on the planet. The faster Mutinex makes it efficient — where every investment is accountable and every decision is evidenced — the better it works for everyone. That's not a product pitch. That's a category-defining ambition." }
+    ]
+  },
+  theseus: {
+    title: "Why Theseus matters",
+    layers: [
+      { label: "Level 1", text: "Theseus is the foundation AI model that sits underneath GrowthOS. It's what makes every MMM output Mutinex produces accurate and stable." },
+      { label: "Level 2 — And why does that matter?", text: "Because a model that wobbles every time new data comes in can't be trusted in a boardroom. Stability equals defensibility. When a CFO asks 'how do you know that number is right?', Theseus is the answer." },
+      { label: "Level 3 — And why does that matter?", text: "Because Mutinex publishes its Open MMM Validation Framework — any customer, any competitor can audit the model against it. Transparency about when the model is bad, not just good, is how trust gets earned inside an organisation." },
+      { label: "Level 4 — And why does that matter?", text: "Because trust is what turns a product from 'installed' into 'evangelised'. The team stops managing the vendor and starts championing the decision-making system. That's the difference between a tool and infrastructure." },
+      { label: "Level 5 — And why does that matter?", text: "Because evangelism is how MMM moves from the analytics seat to the C-suite. Without a foundation that's transparent and validated, MAITE is just a chatbot. With Theseus, it's a trusted growth advisor the CFO will accept as evidence. That's the point." }
+    ]
+  },
+  cvm: {
+    title: "Why campaign-level granularity",
+    layers: [
+      { label: "Level 1", text: "Campaign Varying Model moves MMM from channel-level ('does TV work?') to campaign-level ('did this campaign on this publisher in this week work?'). 2,082% more granularity than prior MMM, 33% more accurate than Google Meridian." },
+      { label: "Level 2 — And why does that matter?", text: "Because marketing portfolios are built of campaigns, not channels. A CMO doesn't decide 'do TV' — they decide 'run a second wave of this creative in March'. CVM is the first model that answers at the unit of the actual decision." },
+      { label: "Level 3 — And why does that matter?", text: "Because decision-unit granularity changes the conversation with the CFO. You stop saying 'TV is 3x ROI' and start saying 'this Easter campaign worked 40% harder than last year's'. That moves marketing from a cost line to a portfolio of discrete, measurable investments." },
+      { label: "Level 4 — And why does that matter?", text: "Because when each campaign is a measurable investment, every boardroom question has a specific answer. Premium portfolio traction? Here's the ROI on Cadbury &MORE. Creative working? Here's the format-level lift. That's how marketing stops getting cut first." },
+      { label: "Level 5 — And why does that matter?", text: "Because it closes the last gap between marketing measurement and financial discipline. Every other function reports against discrete decisions. Marketing was the last one reporting against abstract channels. CVM is what makes marketing financially literate — and that's what earns the seat." }
+    ]
+  },
+  action: {
+    title: "Why Action Plans",
+    layers: [
+      { label: "Level 1", text: "Action Plans is prescriptive, not descriptive. The model doesn't just decompose the past — it generates the recommended next action, delivered in plain language through MAITE to anyone in the business." },
+      { label: "Level 2 — And why does that matter?", text: "Because measurement tells you what happened. Operating systems tell you what to do. A dashboard requires an analyst to interpret and a CMO to decide from. Action Plans collapses that into one step — the recommendation lands in front of the decision-maker, grounded in the model." },
+      { label: "Level 3 — And why does that matter?", text: "Because 58 seconds is less than the time it takes to email an analyst. The CMO, the CFO, the brand manager — they all get growth intelligence at the speed of decision, not the speed of reporting cycles. That changes who makes decisions and when." },
+      { label: "Level 4 — And why does that matter?", text: "Because when everyone can query the model, the model stops being an analytics asset and becomes operating infrastructure. The WARC partnership makes that stronger — MAITE is grounded in both the customer's own model and the industry's largest body of effectiveness data." },
+      { label: "Level 5 — And why does that matter?", text: "Because this is where Mutinex stops being a measurement company and becomes a growth company. Reporting is something you receive. Operating infrastructure is something you run the business on. That's Pete's vision — and it's what turns Mutinex from a category leader in MMM into a category of one." }
+    ]
+  },
+  diy: {
+    title: "Why not just build it internally with Swati",
+    layers: [
+      { label: "Level 1", text: "An internal build is 6–12 months before it's reliable enough to act on. Mutinex is live in 4–8 weeks. Decision velocity is the first differentiator." },
+      { label: "Level 2 — And why does that matter?", text: "Because once a model exists internally, Finance will ask whether the methodology was designed to favour marketing. That question alone kills credibility. Mutinex carries external credibility an internal model structurally cannot claim." },
+      { label: "Level 3 — And why does that matter?", text: "Because internal models scale with the capacity of the analyst who owns them — Swati-gated in practice. MAITE scales with the needs of the whole team. One is a bottleneck, the other is infrastructure." },
+      { label: "Level 4 — And why does that matter?", text: "Because the point isn't Mutinex OR internal. The point is Swati governs the model configuration while Mutinex provides infrastructure, the independence credential, and the AI interface. Neither alone gets Ben what he needs. Together they do." },
+      { label: "Level 5 — And why does that matter?", text: "Because the real competitor isn't a build-vs-buy decision. It's status quo inertia. Every month without Mutinex is a month where portfolio allocation happens by advocacy, not evidence. That's the cost worth comparing — not software licence vs analyst salary." }
+    ]
+  },
+  wavemaker: {
+    title: "Why not just lean harder on Wavemaker",
+    layers: [
+      { label: "Level 1", text: "Wavemaker reports are channel-level and tied to reporting cycles. Every new question is a new brief. Mutinex is always-on — any stakeholder, any question, any time." },
+      { label: "Level 2 — And why does that matter?", text: "Because the party that buys media is structurally conflicted when it measures its own effectiveness. That's not a Wavemaker problem — it's an agency-model problem. Mutinex is the only independent layer above the agency relationship." },
+      { label: "Level 3 — And why does that matter?", text: "Because retail media alone is ~$1B in ANZ, and retailers report their own incrementality. Platform AI optimises inside its own walled garden. Without an independent layer, the CFO can't trust any of it." },
+      { label: "Level 4 — And why does that matter?", text: "Because the frame isn't 'Mutinex vs Wavemaker'. It's 'Mutinex validates Wavemaker's recommendations independently, which makes Wavemaker's strategy stronger when they walk into Ben's office'. The agency wins when the measurement layer above them is independent." },
+      { label: "Level 5 — And why does that matter?", text: "Because the world Mutinex is building is one where every party in the marketing system — client, agency, platform — is measured by the same independent yardstick. That's the last inefficient economic market becoming efficient. Everyone who's good at their job benefits. The only losers are the ones who were hiding behind conflicted measurement." }
+    ]
+  }
+};
+
+const SIM_QUESTIONS = [
+  { cat: "mission", q: "What is Mutinex?", a: "Mutinex is a growth engine. It gives every person responsible for growth — the CMO, the CFO, the CEO — instant, credible answers to the questions that determine how money gets invested. It sits at the intersection of the most accurate measurement science available and a real-time system of action that tells people exactly what to do with that knowledge.", fu: "And why does it matter that it's for the whole C-suite, not just marketing?" },
+  { cat: "mission", q: "Why is Mutinex a growth engine and not a measurement tool?", a: "Because measurement is backwards-looking — it tells you what happened. A growth engine is forward-looking — it tells you what to do, where the next dollar should go, what will work. Action Plans is the product that makes that concrete. The model doesn't just decompose the past, it generates a recommended action for the future. That's not measurement. That's operating infrastructure for growth.", fu: "And why does the word 'operating infrastructure' matter more than 'measurement'?" },
+  { cat: "mission", q: "What category is Mutinex actually in?", a: "Mutinex invented a category called BAM — Business Answers Modelling. Not MMM. BAM. The distinction is intentional. MMM answers marketing questions for marketers. BAM answers business questions for anyone responsible for growth — which means the CMO, the CFO, the board. Henry used the phrase 'Bloomberg terminal for growth' deliberately. Bloomberg didn't disrupt financial newspapers, it built the infrastructure every trading decision runs on. Mutinex is doing the same for growth.", fu: "And what would it mean if BAM became the standard — what happens to agency reporting?" },
+  { cat: "product", q: "What does Theseus do that's different?", a: "Theseus is the foundation AI model that makes every Mutinex output defensible. The differentiator isn't accuracy as a number — it's stability when new data arrives and the fact that it's validated in the industry's first open-source MMM validation framework. Any competitor can audit it. That move — publishing the test suite rather than claiming the result — is what turns a vendor claim into something a CFO will accept.", fu: "And why does transparency matter more than accuracy in a CFO's eyes?" },
+  { cat: "product", q: "What does CVM actually change?", a: "CVM moves MMM from 'does TV work on average?' to 'did this specific campaign on this specific publisher in this specific week work?'. A 33% error reduction versus Google Meridian, and a 2,082% jump in granularity — roughly 4,500 ROI signals over four years instead of a couple of dozen. Marketing portfolios are built of campaigns, not channels. CVM is the first model that answers at the unit of the actual decision.", fu: "And why is decision-unit granularity a step change, not an upgrade?" },
+  { cat: "product", q: "What makes Action Plans different from a dashboard?", a: "A dashboard tells you what happened and needs an analyst to interpret it. Action Plans tells you what to do — the recommendation comes out of the model, grounded in it, and lands in front of whoever needs to make the decision. Combined with MAITE, the whole C-suite gets growth intelligence at the speed of decision, not the speed of reporting cycles. That's the shift from analytics asset to operating infrastructure.", fu: "And why does that speed change who makes decisions?" },
+  { cat: "product", q: "Why does the WARC partnership matter?", a: "WARC's marketing effectiveness data feeds directly into MAITE and GrowthOS. Which means when a customer queries the model, they're not just querying their own data — they're querying it enriched with the industry's largest body of effectiveness research. That gives answers context no single-customer model could generate. It's what makes MAITE credible to industries beyond the early adopters.", fu: "And why is third-party context a competitive moat rather than a nice-to-have?" },
+  { cat: "sales", q: "What makes a great AE at Mutinex?", a: "Someone who never sells a feature. Someone who walks into a room and immediately understands what growth problem the business is trying to solve — and connects every conversation back to that problem. The product sells itself once the right person understands what it actually does. The AE's job is to get the right people to that understanding as fast as possible.", fu: "And why is feature-selling actively destructive at this price point?" },
+  { cat: "sales", q: "How do you learn a new product?", a: "By using it in a real context before I need to sell it. I built the Mondelez case study not because it was assigned — I went to that depth because I wanted to understand what the product actually solves in a specific business, for a specific person, with specific commercial stakes. Simple is harder than complex. When I can explain Mutinex to a CFO who's never heard of MMM and have them lean forward — that's when I know I understand it well enough to sell it.", fu: "And why would that depth earn you more meetings than a polished pitch would?" },
+  { cat: "sales", q: "What would you do in your first 90 days?", a: "First: sit in on customer onboardings, proof plan presentations and MAITE demos — actively testing my understanding against real customer reactions. Second: identify three to five accounts where the conditions are right — active measurement pain, a commercially literate CMO, a CFO already asking hard questions about marketing ROI, a portfolio complex enough that budget allocation is a real decision problem. Third: build the first account plan to the same depth as the Mondelez case study. That depth is what earns the right to a CMO's time.", fu: "And why that sequence in that order, not the reverse?" },
+  { cat: "sales", q: "How would you sell Mutinex to a CFO, not a CMO?", a: "I'd stop talking about marketing. I'd talk about the reliability of the inputs to a $50m portfolio decision. I'd talk about whether the CFO's marketing line is a cost to manage or a lever to compound. I'd show the econometric counterfactual on brand investment protecting volume through price increases. Mutinex doesn't sell to CFOs by translating marketing language — it sells by speaking finance language about marketing investment.", fu: "And what question would you want that CFO to walk out asking their CMO?" },
+  { cat: "case", q: "What's the weakest part of your Mondelez case study?", a: "I initially positioned Mutinex too heavily as a measurement solution for the marketing team. I didn't sufficiently articulate the value up to the CFO, CEO and board — that Mutinex changes the commercial conversation at the very top of the organisation, not just within marketing. I was thinking about solving Ben's problem rather than thinking about what Mutinex actually does to the entire business decision-making architecture. That's the reframe I've internalised.", fu: "And what would you change in your approach to Ben as a result?" },
+  { cat: "case", q: "Why Mondelez, specifically?", a: "Three reasons. One — measurable pain: volume declined 3.5% in Q1 2025 as pricing pushed consumers away, so the CFO is already asking whether brand investment protects volume. Two — a commercially literate CMO in Ben Wicks, who's back from Europe and has the architect's eye. Three — a complex portfolio across seven brands with an agency-gated measurement model that can't be portfolio-neutral. All three conditions mean Mutinex isn't a nice-to-have, it's the answer to a question Ben's already being asked.", fu: "And why is a commercially literate CMO a better target than a marketing-led one?" },
+  { cat: "personal", q: "Why Mutinex, why now?", a: "Because Mutinex is at the inflection point where the product has outrun the category's vocabulary. The MMM label doesn't describe what this is anymore. That's the rarest moment to join a company — when the product is category-defining but the sales motion is still being written. I want to be in that gap. And because the mission — making the last inefficient economic market efficient — is genuinely one of the most interesting problems in software right now.", fu: "And what would you regret not doing if you didn't take this?" },
+  { cat: "personal", q: "Why you, not someone with more SaaS sales experience?", a: "Because this isn't a SaaS sale at this price point. At this price point it's a boardroom sale — a conversation about how a $50m marketing line becomes evidenced, not a conversation about software licences. And what that takes is someone who can go deep on a specific business, understand what growth problem it's trying to solve, and connect every conversation back to that problem. The Mondelez case study is the proof of that depth. I'd rather compete on whether I understand the business than whether I've closed 40 mid-market SaaS deals.", fu: "And where would a more experienced SaaS AE outperform you — be honest?" },
+  { cat: "hard", q: "What do you think Mutinex gets wrong, or is most at risk of getting wrong?", a: "The thing I'd watch: the product is getting more sophisticated — Theseus, CVM, Action Plans — and the risk at scale is that the sales motion drifts towards showing that sophistication. But the value is the opposite — it's that a CFO doesn't need to understand any of it to make a better decision. The tension between 'how impressive is this' and 'how accessible is this' is where I'd expect things to get hard, especially as headcount scales 40% and North America opens up. Simple is harder than complex — and maintaining that discipline at scale is a non-trivial cultural problem.", fu: "And how would you personally contribute to the accessible version of the pitch, not the sophisticated one?" },
+  { cat: "hard", q: "What don't you know about Mutinex that you should?", a: "Three things I'm honest about. One — I haven't seen MAITE handle a genuinely hostile CFO question live; I've read about it, I haven't watched it. Two — I don't yet know the internal rhythm of how Pete's product roadmap trades off against the sales team's near-term revenue needs, and that's important. Three — I don't have first-hand instinct for which verticals the North America expansion will hit hardest; that's a learn-on-the-job thing and I'm not pretending otherwise. What I'd do with the first 30 days is close those three gaps.", fu: "And why admitting that is more useful than pretending?" },
+  { cat: "hard", q: "Tell me honestly — why did Round 2 go badly?", a: "Two things. I described Mutinex as a measurement tool when it's a growth engine. That framing closed down the whole conversation because it put the value in the marketing team, not the C-suite. And I was nervous — which meant I reached for the safest, most rehearsed framing rather than the more ambitious one. Both of those things are fixable, and both are fixed. The reframe is internalised now. And showing up to this conversation knowing exactly what went wrong is part of why I can hold it steadily this time.", fu: "And how do I know the reframe is genuinely internalised and not just better-rehearsed?" },
+  { cat: "hard", q: "If I said no to you today, what would you do differently in your next interview at a similar company?", a: "I'd start from the category, not the product. In this process I spent most of my prep on what Mutinex does and less on what category it's creating — and the two are different. A CMO or CPO in the next company will want to hear how you think about the market they're trying to build, not just the tool they're trying to sell. That would be the first thing I'd change. And I'd bring a worked case study unprompted — because that's how you get credibility before the first real meeting.", fu: "And what does that tell you about what Pete is actually testing in this interview?" },
+  { cat: "hard", q: "Give me a sharp one-liner: what is Mutinex, really?", a: "Mutinex is the first operating system for growth — the Bloomberg terminal for every business question about how money gets invested to grow a company.", fu: "Defend that. Why 'operating system' and not 'platform'?" }
+];
+
+// ====== NAV ======
+const tabs = document.querySelectorAll('nav.tabs button');
+tabs.forEach(t => t.addEventListener('click', () => {
+  tabs.forEach(x => x.classList.remove('active'));
+  t.classList.add('active');
+  const id = t.dataset.tab;
+  const el = document.getElementById(id);
+  if (el) window.scrollTo({ top: el.offsetTop - 70, behavior: 'smooth' });
+}));
+
+// Tab highlight on scroll
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY + 120;
+  let current = 'value';
+  sections.forEach(s => { if (s.offsetTop <= y) current = s.id; });
+  tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === current));
+});
+
+// ====== TENURE BAR ======
+const tbar = document.getElementById('tenure-bar');
+const tused = document.getElementById('tenure-used');
+let tcount = 6;
+const renderTenure = () => {
+  tbar.innerHTML = '';
+  for (let i = 0; i < 36; i++) {
+    const s = document.createElement('div');
+    s.className = 'tick' + (i < tcount ? ' used' : '');
+    tbar.appendChild(s);
+  }
+  tused.textContent = tcount;
+};
+tbar && renderTenure();
+tbar && tbar.addEventListener('click', () => { tcount = (tcount + 6) % 40; if (tcount === 0) tcount = 6; renderTenure(); });
+
+// ====== PRODUCT ACCORDION ======
+function toggleProduct(id) {
+  const el = document.querySelector(`.product[data-product="${id}"]`);
+  el.classList.toggle('open');
+}
+
+// ====== CASE STUDY ACCORDION ======
+function toggleCase(id) {
+  const el = document.querySelector(`.case-card[data-case="${id}"]`);
+  if (el) el.classList.toggle('open');
+}
+
+// ====== DRILL ======
+const drillPicker = document.getElementById('drill-picker');
+const drillStage = document.getElementById('drill-stage');
+const drillNext = document.getElementById('drill-next');
+const drillReset = document.getElementById('drill-reset');
+const drillSelftest = document.getElementById('drill-selftest');
+const drillSelftestPane = document.getElementById('drill-selftest-pane');
+let currentDrill = 'mission';
+let drillLevel = 0;
+
+function renderDrill() {
+  drillStage.innerHTML = '';
+  const data = DRILLS[currentDrill];
+  for (let i = 0; i <= drillLevel; i++) {
+    if (i >= data.layers.length) break;
+    const d = document.createElement('div');
+    d.className = 'drill-level';
+    d.innerHTML = `<span class="badge">L${i+1}</span><div class="prompt">${data.layers[i].label}</div><div class="answer">${data.layers[i].text}</div>`;
+    drillStage.appendChild(d);
+    setTimeout(() => d.classList.add('show'), 30);
+  }
+  drillNext.disabled = drillLevel >= data.layers.length - 1;
+  drillNext.textContent = drillLevel >= data.layers.length - 1 ? 'Full drill complete ✓' : 'And why? →';
+}
+
+drillPicker.querySelectorAll('button').forEach(b => {
+  b.addEventListener('click', () => {
+    drillPicker.querySelectorAll('button').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    currentDrill = b.dataset.drill;
+    drillLevel = 0;
+    renderDrill();
+    const ta = drillSelftestPane.querySelector('textarea');
+    if (ta) ta.value = '';
+  });
+});
+drillNext.addEventListener('click', () => {
+  const data = DRILLS[currentDrill];
+  if (drillLevel < data.layers.length - 1) { drillLevel++; renderDrill(); }
+});
+drillReset.addEventListener('click', () => { drillLevel = 0; renderDrill(); });
+drillSelftest.addEventListener('click', () => { drillSelftestPane.classList.toggle('hidden'); });
+renderDrill();
+
+// ====== SIMULATOR ======
+const simCat = document.getElementById('sim-cat');
+const simQ = document.getElementById('sim-q');
+const simA = document.getElementById('sim-answer');
+const simFU = document.getElementById('sim-fu');
+const simReveal = document.getElementById('sim-reveal');
+const simLabel = document.getElementById('sim-label');
+const simTimer = document.getElementById('sim-timer');
+const simNew = document.getElementById('sim-new');
+const simStart = document.getElementById('sim-start');
+const simShow = document.getElementById('sim-show');
+const simFubtn = document.getElementById('sim-fubtn');
+
+let simActiveCat = 'all';
+let simCurrent = null;
+let simInterval = null;
+let simSeconds = 60;
+
+simCat.querySelectorAll('button').forEach(b => {
+  b.addEventListener('click', () => {
+    simCat.querySelectorAll('button').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    simActiveCat = b.dataset.cat;
+  });
+});
+
+function pickQuestion() {
+  let pool = SIM_QUESTIONS;
+  if (simActiveCat !== 'all') pool = SIM_QUESTIONS.filter(q => q.cat === simActiveCat);
+  if (pool.length === 0) return null;
+  const chosen = pool[Math.floor(Math.random() * pool.length)];
+  return chosen;
+}
+
+simNew.addEventListener('click', () => {
+  simCurrent = pickQuestion();
+  if (!simCurrent) { simQ.textContent = 'No questions in that category.'; return; }
+  simQ.innerHTML = simCurrent.q;
+  simReveal.classList.add('hidden');
+  simFU.classList.add('hidden');
+  simLabel.textContent = `Category: ${simCurrent.cat.toUpperCase()} · Answer out loud before revealing.`;
+  stopTimer();
+  simSeconds = 60; updateTimer();
+});
+
+simStart.addEventListener('click', () => {
+  if (simInterval) { stopTimer(); return; }
+  simSeconds = 60;
+  updateTimer();
+  simInterval = setInterval(() => {
+    simSeconds--;
+    updateTimer();
+    if (simSeconds <= 0) { stopTimer(); simTimer.textContent = "Time's up"; }
+  }, 1000);
+  simStart.textContent = 'Stop timer';
+});
+
+function stopTimer() {
+  if (simInterval) { clearInterval(simInterval); simInterval = null; }
+  simStart.textContent = 'Start 60s timer';
+}
+
+function updateTimer() {
+  const m = Math.floor(Math.max(0, simSeconds) / 60);
+  const s = Math.max(0, simSeconds) % 60;
+  simTimer.textContent = `${m}:${s.toString().padStart(2, '0')}`;
+}
+
+simShow.addEventListener('click', () => {
+  if (!simCurrent) return;
+  simA.innerHTML = '<strong>Framework answer</strong>' + simCurrent.a;
+  simReveal.classList.remove('hidden');
+  simFU.classList.add('hidden');
+});
+
+simFubtn.addEventListener('click', () => {
+  if (!simCurrent) return;
+  simReveal.classList.remove('hidden');
+  simFU.innerHTML = '<strong>Likely follow-up</strong>' + simCurrent.fu;
+  simFU.classList.remove('hidden');
+});
+
+// ====== CHECKLIST ======
+document.querySelectorAll('#checklist li').forEach(li => {
+  li.addEventListener('click', () => li.classList.toggle('done'));
+});
+</script>
+
+</body>
+</html>
